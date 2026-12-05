@@ -322,3 +322,7 @@ a.segue:hover, a.segue:focus-visible { text-decoration: underline; text-decorati
 .next-card.is-sealed .keep-artist { opacity: 0.7; }
 .bottom-bar .bar-next.is-sealed { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 52px; gap: 2px; background: transparent; color: rgba(242, 237, 227, 0.55); border: 1px dashed rgba(242, 237, 227, 0.35); }
 @media (min-width: 1024px) { .bottom-bar .bar-next.is-sealed { flex-direction: row; gap: 10px; padding: 0 18px; justify-self: end; } }
+
+/* ---------- "Under the radar" badge (artists under 10K monthly listeners) ---------- */
+.radar-badge { display: inline-flex; align-items: center; gap: 7px; padding: 6px 10px 5px; background: var(--paper); color: var(--spot); border: 2px solid var(--ink); box-shadow: 2px 2px 0 var(--ink); font-family: var(--font-mono); font-size: 12px; font-weight: 700; letter-spacing: 0.08em; transform: rotate(-3deg); }
+.radar-badge svg { color: var(--ink); flex-shrink: 0; }

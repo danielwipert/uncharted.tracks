@@ -12,6 +12,7 @@ Run it from this folder with:
     python build.py
 """
 
+import csv
 import re
 import shutil
 from pathlib import Path
@@ -27,6 +28,10 @@ TEMPLATES = ROOT / "templates"
 STATIC = ROOT / "static"
 OUTPUT = ROOT / "_site"
 PHOTO_CACHE = ROOT / ".cache" / "photos"
+MASTER_FILE = ROOT / "data" / "master.csv"
+
+# "Under the radar" badge: artists below this many Spotify monthly listeners.
+UNDER_RADAR_LIMIT = 10_000
 WEAR_TEXTURE = STATIC / "img" / "wear.png"
 
 # Every song must have these. Anything else (photo, songwriters...) is optional.
@@ -144,9 +149,29 @@ def smart_quotes(text):
 TEXT_FIELDS = ["title", "artist", "essay", "pull_quote", "quote", "segue", "photo_alt"]
 
 
+def load_listeners():
+    """Monthly listeners for each Spotify track, from the track database."""
+    if not MASTER_FILE.exists():
+        return {}
+    with open(MASTER_FILE, encoding="utf-8") as f:
+        return {r["spotify_track_id"]: r.get("monthly_listeners", "") for r in csv.DictReader(f)}
+
+
+def is_under_radar(song, listeners):
+    """True if the artist has fewer than UNDER_RADAR_LIMIT monthly listeners.
+    A song can force it either way with 'under_the_radar: true/false' in songs.yaml."""
+    if "under_the_radar" in song:
+        return bool(song["under_the_radar"])
+    m = re.search(r"track/([A-Za-z0-9]+)", song.get("spotify_url") or "")
+    count = listeners.get(m.group(1), "") if m else ""
+    return count.isdigit() and int(count) < UNDER_RADAR_LIMIT
+
+
 def add_extras(songs):
     """Add the things templates need that aren't typed in by hand."""
+    listeners = load_listeners()
     for song in songs:
+        song["under_radar"] = is_under_radar(song, listeners)
         for field in TEXT_FIELDS:
             song[field] = smart_quotes(song.get(field))
     for i, song in enumerate(songs):

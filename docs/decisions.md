@@ -52,3 +52,4 @@
 | 2026-12-05 | Go public with No. 50 (hidden_preview off) | Start posting now; the editors note tells people to check back | songs.yaml |
 | 2026-12-05 | "Hometown" becomes "Home base": where the artist is based now, not where they are from. Record sticker reads BASED IN …; File Under reads "Based in …" | Dan cares where artists are now | songs.yaml `home_base`; templates/song.html |
 | 2026-12-05 | No. 49: "good fight" by min.a (based in New York, NY; self-released; written by min.a and Gloria Kaiyi; photo by Myu Inoue) | Second song of the countdown | songs.yaml |
+| 2026-12-05 | "Under the radar" badge on the song cover for artists under 10K Spotify monthly listeners; automatic from data/master.csv, number never shown; can be forced with under_the_radar: true/false | Spotlights the smallest artists, the point of Uncharted Tracks | build.py `UNDER_RADAR_LIMIT`; templates/song.html |

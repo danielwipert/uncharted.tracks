@@ -79,3 +79,21 @@ songs:
     spotify_url: "https://open.spotify.com/track/6Z6Bpn0PhiP1hMRNlf2OmH"
     apple_music_url: "https://music.apple.com/us/song/good-fight/1872496552"
     youtube_url: "https://www.youtube.com/watch?v=m2Omxvuwses"
+
+  - rank: 48
+    slug: autofill
+    title: "Autofill"
+    artist: "Holly Munro"
+    home_base: "Dublin, Ireland"
+    record_label: "Self-released"
+    release_month: "September"
+    duration: "3:57"
+    songwriters: "Holly Munro"
+    pull_quote: "[Pull quote]"
+    essay: |
+      [Essay coming]
+    bandcamp_url: "https://hollymunromusic.bandcamp.com/track/autofill"
+    bandcamp_track_id: "3530743355"
+    spotify_url: "https://open.spotify.com/track/0z3I6S0MabN1lGCPyhcDQJ"
+    apple_music_url: "https://music.apple.com/us/album/autofill/6807954078?i=6807954079"
+    youtube_url: "https://www.youtube.com/watch?v=Tp2dvRfrJ-0"
