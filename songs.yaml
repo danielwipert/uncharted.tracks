@@ -21,6 +21,7 @@ site:
   # Change to false on launch day.
   hidden_preview: false
   countdown_at: 47
+  url: "https://unchartedtracks.danielwipert.com"   # used for link previews (Facebook, iMessage, etc.)
   year: 2026
   list_size: 50
   brand: "Uncharted Tracks"   # the publication; each year's list is an issue of it

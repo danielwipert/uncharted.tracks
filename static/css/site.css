@@ -338,3 +338,12 @@ a.segue:hover, a.segue:focus-visible { text-decoration: underline; text-decorati
 .radar-note p.radar-count { margin: 10px 0 0; font-family: var(--font-mono); line-height: 1.4; font-size: 11px; letter-spacing: 0.08em; color: var(--spot); }
 .radar-empty { padding: 30px 0; color: var(--ink-soft); }
 @media (min-width: 1024px) { .radar-title { font-size: 96px; } .radar-note { max-width: 560px; align-self: flex-start; } }
+
+/* ---------- Small phones (under 400px wide) ---------- */
+@media (max-width: 399px) {
+  .jump-bar { gap: 6px; }
+  .jump-bar a { padding: 0 9px; font-size: 12px; }
+  .record { width: 150px; height: 150px; }
+  .file-under { gap: 10px; }
+}
+.radar-back { display: inline-flex; align-items: center; min-height: 44px; }

@@ -2,7 +2,11 @@
 {% block head %}
   <meta name="description" content="{{ site.author }}'s {{ total }} favorite songs of {{ site.year }}, one short essay each.">
   <meta property="og:title" content="{{ site.brand }} · {{ site.title }}">
-  <meta property="og:description" content="{{ site.author }}'s {{ total }} favorite songs of {{ site.year }}.">
+  <meta property="og:description" content="{{ site.author }}'s {{ total }} favorite songs of {{ site.year }}, counting down one at a time.">
+  <meta property="og:url" content="{{ site.url }}/">
+  <meta property="og:image" content="{{ site.url }}/static/img/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
 {% endblock %}
 {% block content %}
 <div class="home">
