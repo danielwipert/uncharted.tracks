@@ -39,7 +39,10 @@ songs:
     release_month: "July"
     duration: "3:46"
     songwriters: "Ellur and Cai Alty"
-    # photo: "img/photos/ellur.jpg"   # add when we have one, with photo_alt and photo_credit
+    photo: "img/photos/ellur.jpg"
+    photo_focus_y: 0.35
+    photo_alt: "Ellur, with long curly hair and a black top, glancing to the side against a pale wall"
+    photo_credit: "Press photo"   # TODO: confirm the photographer
     pull_quote: "It's a jolt in the arm, unlike hardly any other song I heard this year."
     essay: |
       What strikes me most about "False Start" is the production. It's clean and full, and everything sits exactly where it should. Then it all pops at the same moment.
