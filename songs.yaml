@@ -26,7 +26,7 @@ site:
   brand: "Uncharted Tracks"   # the publication; each year's list is an issue of it
   title: "Top 50 of 2026"
   author: "Dan Wipert"
-  editors_note: "[Two or three short lines about this year's list: what it is, how you picked them, and how to use the page.]"
+  editors_note: "My 50 favorite songs of 2026. Chances are you haven’t heard most of them, which is the whole reason I do this. I’m counting down one at a time, so start at No. 50 and check back for the rest."
 
 songs:
 
