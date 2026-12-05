@@ -20,7 +20,7 @@ site:
   # true = a hidden preview: search engines are asked not to list the site.
   # Change to false on launch day.
   hidden_preview: false
-  countdown_at: 50
+  countdown_at: 49
   year: 2026
   list_size: 50
   brand: "Uncharted Tracks"   # the publication; each year's list is an issue of it
@@ -55,3 +55,27 @@ songs:
     spotify_url: "https://open.spotify.com/track/5cdPGLAuSXeuEpG1nl4HCm"
     apple_music_url: "https://music.apple.com/us/song/6782869337"
     youtube_url: "https://www.youtube.com/watch?v=S-hH53JcQwA"
+
+  - rank: 49
+    slug: good-fight
+    title: "good fight"
+    artist: "min.a"
+    home_base: "New York, NY"
+    record_label: "Self-released"
+    release_month: "February"
+    duration: "2:38"
+    songwriters: "min.a and Gloria Kaiyi"
+    photo: "img/photos/min-a.jpg"
+    photo_focus_y: 0.3
+    photo_alt: "min.a in blue light, hair swinging, with the words good fight in tiny lights across her face"
+    photo_credit: "Photo: Myu Inoue"
+    pull_quote: "It uses space, and that gives it an oscillating vibe that's really entrancing."
+    essay: |
+      The standout on "good fight" is how well the parts intertwine. It's sonically rich and dynamic, and the production is stellar.
+
+      What really gets me is how it uses space. There's no constant melody, bass or drums holding everything down, and that gives the song an oscillating vibe that's really entrancing.
+    bandcamp_url: "https://minaleebae.bandcamp.com/track/good-fight"
+    bandcamp_track_id: "1957469292"
+    spotify_url: "https://open.spotify.com/track/6Z6Bpn0PhiP1hMRNlf2OmH"
+    apple_music_url: "https://music.apple.com/us/song/good-fight/1872496552"
+    youtube_url: "https://www.youtube.com/watch?v=m2Omxvuwses"

@@ -51,3 +51,4 @@
 | 2026-12-05 | Site address: unchartedtracks.danielwipert.com (Cloudflare CNAME to danielwipert.github.io, DNS only; set in GitHub Pages settings) | Uses a domain Dan already owns; no new domain to buy | Cloudflare DNS; GitHub Pages settings |
 | 2026-12-05 | Go public with No. 50 (hidden_preview off) | Start posting now; the editors note tells people to check back | songs.yaml |
 | 2026-12-05 | "Hometown" becomes "Home base": where the artist is based now, not where they are from. Record sticker reads BASED IN …; File Under reads "Based in …" | Dan cares where artists are now | songs.yaml `home_base`; templates/song.html |
+| 2026-12-05 | No. 49: "good fight" by min.a (based in New York, NY; self-released; written by min.a and Gloria Kaiyi; photo by Myu Inoue) | Second song of the countdown | songs.yaml |
