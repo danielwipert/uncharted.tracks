@@ -41,3 +41,7 @@
 | 2026-11-26 | Fill the master from the Spotify API first, then MusicBrainz (by ISRC), research agents for leftovers | Spotify no longer gives label/followers; MusicBrainz is free and fills label, hometown, songwriters | tools/pull_spotify.py |
 | 2026-11-26 | Audience number: monthly listeners only (from public Spotify artist pages); followers dropped | Not in the API; followers aren't on the public page | docs/track-database.md |
 | 2026-11-26 | Site build merges master facts + working-sheet fields by track ID into songs.yaml; working sheet wins | Facts stay clean, Dan's fixes always win | (merge step, to build) |
+| 2026-12-05 | Strict countdown release: No. 50 first, one song at a time, whenever a song is ready | Builds suspense; fits a busy schedule | songs.yaml `countdown_at`; build.py |
+| 2026-12-05 | Unreleased songs are sealed "??" polaroids with only their number; no page is built for them | Nothing can leak by guessing a link or reading the code | templates/home.html |
+| 2026-12-05 | A song can go up with the dotted placeholder and get its photo later | Get songs up fast while photos are requested | songs.yaml |
+| 2026-12-05 | No. 50: "False Start" by Ellur feat. Cai Alty (Halifax, England; Dance to the Radio; written by Ellur and Cai Alty) | First song of the countdown | songs.yaml |
