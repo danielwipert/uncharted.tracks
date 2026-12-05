@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block title %}Under the Radar · {{ site.brand }} {{ site.title }}{% endblock %}
+{% block head %}
+  <meta name="description" content="The artists on {{ site.author }}'s {{ site.title }} with fewer than 10,000 monthly listeners.">
+  <meta property="og:title" content="Under the Radar · {{ site.brand }} · {{ site.title }}">
+{% endblock %}
+{% block content %}
+<div class="home radar-page">
+
+  <header class="radar-header">
+    <a class="radar-back mono strong" href="{{ root }}">← ALL {{ total }}</a>
+    <p class="nameplate">{{ site.brand | upper }}</p>
+    <span class="mono strong">THE {{ site.year }} ISSUE · {{ site.author | upper }}</span>
+    <h1 class="radar-title">
+      <svg width="54" height="54" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="8" cy="8" r="1.6" fill="currentColor" stroke="none"/><path d="M4.5 11.5a5 5 0 0 1 0-7M11.5 4.5a5 5 0 0 1 0 7"/><path d="M2.2 13.8a8.2 8.2 0 0 1 0-11.6M13.8 2.2a8.2 8.2 0 0 1 0 11.6"/></svg>
+      UNDER THE RADAR
+    </h1>
+    <section class="editors-note radar-note" aria-label="About this list">
+      <span class="tape tape-note" aria-hidden="true"></span>
+      <p>Every artist here has fewer than 10,000 monthly listeners on Spotify. Get in early.</p>
+      <p class="mono radar-count">{{ songs | length }} SO FAR · MORE AS THE COUNTDOWN GOES</p>
+    </section>
+  </header>
+
+  <section class="wall-part" aria-label="Under the radar songs">
+    {% if songs %}
+    <ol class="wall">
+      {% for song in songs %}
+      <li>
+        <a class="polaroid" href="{{ root }}{{ song.url }}" style="--tilt: {{ song.tilt }}; --song: {{ song.ink }}">
+          <span class="polaroid-photo">
+            {% if song.square_img %}
+            <img src="{{ root }}{{ song.square_img }}" alt="{{ song.photo_alt }}" width="720" height="720" loading="lazy">
+            {% else %}
+            <span class="placeholder-dots" aria-hidden="true"></span>
+            {% endif %}
+          </span>
+          <span class="polaroid-title">{{ song.title }}</span>
+          <span class="polaroid-artist mono">{{ song.artist }}</span>
+          <span class="tape tape-polaroid" aria-hidden="true"></span>
+          <span class="rank-sticker" aria-label="Number {{ song.rank }}">{{ song.rank }}</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ol>
+    {% else %}
+    <p class="mono radar-empty">Nothing here yet. Check back as the countdown goes.</p>
+    {% endif %}
+  </section>
+
+  <footer class="home-footer mono">{{ site.brand | upper }} · {{ site.title | upper }} · {{ site.author | upper }}</footer>
+</div>
+{% endblock %}

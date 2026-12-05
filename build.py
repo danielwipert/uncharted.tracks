@@ -275,6 +275,14 @@ def build():
         html = song_template.render(site=site, song=song, total=site["list_size"], root="../../")
         (page_dir / "index.html").write_text(html, encoding="utf-8")
 
+    # "Under the radar" page: every live song by an artist under 10K monthly listeners.
+    radar_dir = OUTPUT / "under-the-radar"
+    radar_dir.mkdir()
+    radar_songs = [s for s in songs if s["under_radar"]]
+    html = env.get_template("radar.html").render(
+        site=site, songs=radar_songs, total=site["list_size"], root="../")
+    (radar_dir / "index.html").write_text(html, encoding="utf-8")
+
     # Tells GitHub Pages to serve the files as-is.
     (OUTPUT / ".nojekyll").write_text("", encoding="utf-8")
 

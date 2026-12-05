@@ -30,10 +30,10 @@
         {% endif %}
         <div class="cover-text">
           {% if song.under_radar %}
-          <span class="radar-badge" title="Fewer than 10,000 monthly listeners on Spotify">
+          <a class="radar-badge" href="{{ root }}under-the-radar/" title="Fewer than 10,000 monthly listeners on Spotify. See them all.">
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="1.6" fill="currentColor" stroke="none"/><path d="M4.5 11.5a5 5 0 0 1 0-7M11.5 4.5a5 5 0 0 1 0 7"/><path d="M2.2 13.8a8.2 8.2 0 0 1 0-11.6M13.8 2.2a8.2 8.2 0 0 1 0 11.6"/></svg>
             UNDER THE RADAR
-          </span>
+          </a>
           {% endif %}
           <h1 class="song-card">
             <span class="song-card-title">“{{ song.title }}”</span>
