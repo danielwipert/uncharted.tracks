@@ -46,3 +46,5 @@
 | 2026-12-05 | A song can go up with the dotted placeholder and get its photo later | Get songs up fast while photos are requested | songs.yaml |
 | 2026-12-05 | No. 50: "False Start" by Ellur feat. Cai Alty (Halifax, England; Dance to the Radio; written by Ellur and Cai Alty) | First song of the countdown | songs.yaml |
 | 2026-12-05 | Remove the crease from the worn-print texture (dust, scratches and chewed edges stay) | The crease cut across faces | static/img/wear.png |
+| 2026-12-05 | Polish pass: curly quotes everywhere, photo caption shows only the credit, boxed drop cap, more room above the big rank number, dashed "coming soon" cards and bar slot | Cleaner, more finished look before going public | static/css/site.css; build.py; templates/song.html |
+| 2026-12-05 | Treated photo file names carry a fingerprint | Browsers always load the newest photo treatment | photos.py |

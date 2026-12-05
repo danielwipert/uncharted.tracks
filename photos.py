@@ -218,13 +218,16 @@ def make_treated_photos(src, out_dir, slug, wear_path, cache_dir, focus_y=0.25):
     out_dir.mkdir(parents=True, exist_ok=True)
     cache_dir.mkdir(parents=True, exist_ok=True)
 
-    source_hash = hashlib.md5(src.read_bytes()).hexdigest()[:10]
+    # The fingerprint changes whenever the photo, the worn texture or the recipe changes,
+    # so browsers never show an old copy.
+    source_hash = hashlib.md5(src.read_bytes() + Path(wear_path).read_bytes()
+                              + f"{RECIPE_VERSION}-{focus_y}".encode()).hexdigest()[:10]
     names = {}
     wear = None
     original = None
     for kind, size in SIZES.items():
-        name = f"{slug}-{kind}.jpg"
-        cached = cache_dir / f"{slug}-{kind}-{source_hash}-{RECIPE_VERSION}-{focus_y}.jpg"
+        name = f"{slug}-{kind}-{source_hash}.jpg"
+        cached = cache_dir / name
         if not cached.exists():
             if original is None:
                 original = Image.open(src).convert("RGB")

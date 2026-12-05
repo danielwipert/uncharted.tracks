@@ -131,8 +131,24 @@ def listen_rows(song):
     return rows
 
 
+def smart_quotes(text):
+    """Turn typewriter quotes into proper curly ones: "x" -> “x”, it's -> it’s."""
+    if not isinstance(text, str):
+        return text
+    text = re.sub(r'(^|[\s(\[{—–-])"', r'\1“', text)
+    text = text.replace('"', '”')
+    text = re.sub(r"(^|[\s(\[{—–-])'", r"\1‘", text)
+    return text.replace("'", "’")
+
+
+TEXT_FIELDS = ["title", "artist", "essay", "pull_quote", "quote", "segue", "photo_alt"]
+
+
 def add_extras(songs):
     """Add the things templates need that aren't typed in by hand."""
+    for song in songs:
+        for field in TEXT_FIELDS:
+            song[field] = smart_quotes(song.get(field))
     for i, song in enumerate(songs):
         # Split the essay into paragraphs at each blank line.
         song["paragraphs"] = [" ".join(p.split()) for p in song["essay"].split("\n\n") if p.strip()]

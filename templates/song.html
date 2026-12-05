@@ -38,7 +38,7 @@
       <span class="tape tape-cover" aria-hidden="true"></span>
     </div>
     <div class="big-rank" aria-hidden="true">{{ song.rank }}</div>
-    <p class="caption mono soft">{{ song.artist }}{% if song.photo_credit %} · {{ song.photo_credit }}{% endif %}</p>
+    {% if song.photo_credit %}<p class="caption mono soft">{{ song.photo_credit }}</p>{% endif %}
   </section>
 
   {# ---------- Everything you read ---------- #}
@@ -176,7 +176,7 @@
     {% if song.next %}
     <a class="bar-next" href="{{ root }}{{ song.next.url }}"><svg width="20" height="20" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M4 11h13M12 5l6 6-6 6"/></svg><span class="mono small-bold">NO. {{ song.next.rank }}</span><span class="bar-name">{{ song.next.title }}</span></a>
     {% elif song.coming_next %}
-    <span class="bar-next is-sealed"><span class="mono small-bold">NO. {{ song.coming_next }}</span><span class="bar-name">soon</span></span>
+    <span class="bar-next is-sealed"><span class="mono small-bold">NO. {{ song.coming_next }}</span><span class="bar-name">Coming soon</span></span>
     {% else %}<span></span>{% endif %}
   </nav>
 </div>

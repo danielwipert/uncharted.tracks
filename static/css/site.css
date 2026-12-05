@@ -70,7 +70,7 @@ img { display: block; max-width: 100%; }
 .icon-btn { width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; }
 
 /* ---------- Song page: cover ---------- */
-.cover-wrap { position: relative; padding: 24px var(--gutter) 0; }
+.cover-wrap { position: relative; padding: 34px var(--gutter) 0; }
 .cover { position: relative; transform: rotate(-1.5deg); }
 .cover-photo { position: relative; aspect-ratio: 9 / 14; max-height: 82vh; width: 100%; background: #4A3622; overflow: hidden; }
 .cover-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
@@ -80,7 +80,7 @@ img { display: block; max-width: 100%; }
 .song-card-artist { font-family: var(--font-mono); font-size: 13px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
 .tape { position: absolute; background: var(--tape); box-shadow: 0 1px 2px rgba(0, 0, 0, 0.15); }
 .tape-cover { top: -12px; left: 28px; width: 92px; height: 26px; transform: rotate(-8deg); }
-.big-rank { position: absolute; right: 10px; top: 4px; font-family: var(--font-display); font-size: 120px; line-height: 0.8; color: var(--song); -webkit-text-stroke: 3px var(--ink); transform: rotate(4deg); pointer-events: none; }
+.big-rank { position: absolute; right: 10px; top: 14px; font-family: var(--font-display); font-size: 120px; line-height: 0.8; color: var(--song); -webkit-text-stroke: 3px var(--ink); transform: rotate(4deg); pointer-events: none; }
 .caption { margin: 14px 0 0; line-height: 1.5; }
 
 /* ---------- Song page: reading column ---------- */
@@ -120,7 +120,7 @@ img { display: block; max-width: 100%; }
 
 .essay { padding-top: 16px; font-size: 18px; line-height: 1.6; }
 .essay p { margin: 0 0 18px; }
-.essay p.first::first-letter { float: left; font-family: var(--font-display); font-size: 86px; line-height: 0.82; margin: 6px 10px 0 0; padding: 4px 8px 2px; background: var(--song); }
+.essay p.first::first-letter { float: left; font-family: var(--font-display); font-size: 78px; line-height: 0.78; margin: 7px 12px 0 0; padding: 8px 9px 4px; background: var(--song); border: 2px solid var(--ink); }
 .pull-quote { margin: 26px 0; padding: 18px 0; border-top: 3px solid var(--ink); border-bottom: 3px solid var(--ink); transform: rotate(-1deg); }
 .pull-quote p { margin: 0; font-family: var(--font-display); font-size: 30px; line-height: 1.05; text-transform: uppercase; }
 .end-mark { display: inline-block; width: 12px; height: 12px; background: var(--song); border: 2px solid var(--ink); vertical-align: middle; margin-left: 4px; }
@@ -199,7 +199,7 @@ a.segue:hover, a.segue:focus-visible { text-decoration: underline; text-decorati
   .cover-photo { max-height: calc(100vh - 160px); }
   .cover-text { left: 24px; right: 24px; bottom: 56px; gap: 14px; }
   .song-card-title { font-size: 28px; }
-  .big-rank { font-size: 170px; right: -24px; top: 14px; -webkit-text-stroke-width: 4px; }
+  .big-rank { font-size: 170px; right: -24px; top: 34px; -webkit-text-stroke-width: 4px; }
   .song-body { padding: 40px 0 0; max-width: 600px; }
   .essay { font-size: 20px; line-height: 1.65; }
   .pull-quote p { font-size: 38px; }
@@ -318,5 +318,7 @@ a.segue:hover, a.segue:focus-visible { text-decoration: underline; text-decorati
 .polaroid.big.sealed .sealed-mark { font-size: 72px; }
 .polaroid.sealed .polaroid-title { color: #8F877A; }
 .polaroid.sealed .rank-sticker { background: var(--polaroid); }
-.next-card.is-sealed { opacity: 0.55; cursor: default; }
-.bar-next.is-sealed { opacity: 0.5; }
+.next-card.is-sealed { background: transparent; color: var(--paper); border: 2px dashed rgba(242, 237, 227, 0.45); cursor: default; }
+.next-card.is-sealed .keep-artist { opacity: 0.7; }
+.bottom-bar .bar-next.is-sealed { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 52px; gap: 2px; background: transparent; color: rgba(242, 237, 227, 0.55); border: 1px dashed rgba(242, 237, 227, 0.35); }
+@media (min-width: 1024px) { .bottom-bar .bar-next.is-sealed { flex-direction: row; gap: 10px; padding: 0 18px; justify-self: end; } }
