@@ -20,7 +20,7 @@ site:
   # true = a hidden preview: search engines are asked not to list the site.
   # Change to false on launch day.
   hidden_preview: false
-  countdown_at: 49
+  countdown_at: 48
   year: 2026
   list_size: 50
   brand: "Uncharted Tracks"   # the publication; each year's list is an issue of it
@@ -89,9 +89,17 @@ songs:
     release_month: "September"
     duration: "3:57"
     songwriters: "Holly Munro"
-    pull_quote: "[Pull quote]"
+    photo: "img/photos/holly-munro.jpg"
+    photo_focus_y: 0.3
+    photo_alt: "Holly Munro in a hooded swirl-print jacket, arms crossed, in front of a white lattice window"
+    photo_credit: "Photo: Niamh Barry"
+    pull_quote: "The thing that first grabs you keeps growing the more you listen."
     essay: |
-      [Essay coming]
+      I found "Autofill" through an Instagram ad, of all places. Songs I find on Instagram tend to pull me in right away, and this was one of those where I thought, okay, I have to find this. It went straight onto my Spotify Buzz Bin list.
+
+      It's always a good sign when the thing that first grabs you keeps growing the more you listen. Usually it's the reverse: something catchy in a short clip fades once you hear the full song. Not here.
+
+      Every element of "Autofill" is pleasurable. It's a good song with great vocal stylings that pull you in the entire time.
     bandcamp_url: "https://hollymunromusic.bandcamp.com/track/autofill"
     bandcamp_track_id: "3530743355"
     spotify_url: "https://open.spotify.com/track/0z3I6S0MabN1lGCPyhcDQJ"
