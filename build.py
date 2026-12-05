@@ -13,6 +13,7 @@ Run it from this folder with:
 """
 
 import csv
+import hashlib
 import re
 import shutil
 from pathlib import Path
@@ -251,6 +252,8 @@ def build():
         loader=FileSystemLoader(TEMPLATES),
         autoescape=select_autoescape(["html"]),
     )
+    # A fingerprint of the stylesheet, so browsers load fresh styles whenever they change.
+    env.globals["css_version"] = hashlib.md5((STATIC / "css" / "site.css").read_bytes()).hexdigest()[:8]
 
     # Start from an empty output folder each time.
     if OUTPUT.exists():
