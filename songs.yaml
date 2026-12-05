@@ -19,7 +19,7 @@
 site:
   # true = a hidden preview: search engines are asked not to list the site.
   # Change to false on launch day.
-  hidden_preview: true
+  hidden_preview: false
   countdown_at: 50
   year: 2026
   list_size: 50

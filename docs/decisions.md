@@ -49,3 +49,4 @@
 | 2026-12-05 | Polish pass: curly quotes everywhere, photo caption shows only the credit, boxed drop cap, more room above the big rank number, dashed "coming soon" cards and bar slot | Cleaner, more finished look before going public | static/css/site.css; build.py; templates/song.html |
 | 2026-12-05 | Treated photo file names carry a fingerprint | Browsers always load the newest photo treatment | photos.py |
 | 2026-12-05 | Site address: unchartedtracks.danielwipert.com (Cloudflare CNAME to danielwipert.github.io, DNS only; set in GitHub Pages settings) | Uses a domain Dan already owns; no new domain to buy | Cloudflare DNS; GitHub Pages settings |
+| 2026-12-05 | Go public with No. 50 (hidden_preview off) | Start posting now; the editors note tells people to check back | songs.yaml |
