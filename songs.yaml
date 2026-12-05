@@ -20,7 +20,7 @@ site:
   # true = a hidden preview: search engines are asked not to list the site.
   # Change to false on launch day.
   hidden_preview: false
-  countdown_at: 48
+  countdown_at: 47
   year: 2026
   list_size: 50
   brand: "Uncharted Tracks"   # the publication; each year's list is an issue of it
@@ -105,3 +105,29 @@ songs:
     spotify_url: "https://open.spotify.com/track/0z3I6S0MabN1lGCPyhcDQJ"
     apple_music_url: "https://music.apple.com/us/album/autofill/6807954078?i=6807954079"
     youtube_url: "https://www.youtube.com/watch?v=Tp2dvRfrJ-0"
+
+  - rank: 47
+    slug: grenadine
+    title: "Grenadine"
+    artist: "Sorcha Richardson"
+    home_base: "Dublin, Ireland"
+    record_label: "Faction Records"
+    release_month: "May"
+    duration: "3:09"
+    songwriters: "Sorcha Richardson"
+    photo: "img/photos/sorcha-richardson.jpg"
+    photo_focus_y: 0.3
+    photo_alt: "Sorcha Richardson in a denim jacket among dune grass, with the sea behind her"
+    photo_credit: "Photo: Rich Gilligan"
+    pull_quote: "Folk is easy to imitate but very, very hard to pull off."
+    essay: |
+      Funny that we have two Irish artists in a row here. There's obviously something about the Irish folk scene right now that I'm drawn to.
+
+      "Grenadine" is a little quieter than most songs on this list: a straightforward, folky song. What pulls me in is her voice.
+
+      Folk is easy to imitate but very, very hard to pull off. It takes an open, exposed kind of emotion that's hard to reach even in practice, and incredibly hard to capture on a recording. When that honesty and vulnerability does get captured, it becomes something special. This song is one of those special things.
+    bandcamp_url: "https://sorcharichardson.bandcamp.com/track/grenadine"
+    bandcamp_track_id: "3526238506"
+    spotify_url: "https://open.spotify.com/track/2mmRj1egR3rhLwfpUZazfv"
+    apple_music_url: "https://music.apple.com/us/song/6772278572"
+    youtube_url: "https://www.youtube.com/watch?v=U4MrQ8RZ2pQ"
