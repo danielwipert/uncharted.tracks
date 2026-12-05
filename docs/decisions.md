@@ -45,3 +45,4 @@
 | 2026-12-05 | Unreleased songs are sealed "??" polaroids with only their number; no page is built for them | Nothing can leak by guessing a link or reading the code | templates/home.html |
 | 2026-12-05 | A song can go up with the dotted placeholder and get its photo later | Get songs up fast while photos are requested | songs.yaml |
 | 2026-12-05 | No. 50: "False Start" by Ellur feat. Cai Alty (Halifax, England; Dance to the Radio; written by Ellur and Cai Alty) | First song of the countdown | songs.yaml |
+| 2026-12-05 | Remove the crease from the worn-print texture (dust, scratches and chewed edges stay) | The crease cut across faces | static/img/wear.png |

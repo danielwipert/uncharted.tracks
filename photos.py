@@ -13,7 +13,7 @@ The look is a recreation of the design canvas, layer by layer:
     5. A pale cream haze.
     6. An orange light leak in the top-right corner.
     7. A warm dark edge (vignette).
-    8. The worn layer on top: dust, scratches, crease, chewed edges.
+    8. The worn layer on top: dust, scratches, chewed edges.
 
 To change the look, edit the numbers in RECIPE below and rebuild.
 """
