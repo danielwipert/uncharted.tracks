@@ -38,6 +38,15 @@
     <ol class="wall">
       {% for song in part.songs %}
       <li>
+        {% if song.sealed %}
+        <div class="polaroid sealed" style="--tilt: {{ song.tilt }}; --song: {{ song.ink }}">
+          <span class="polaroid-photo"><span class="sealed-mark" aria-hidden="true">??</span></span>
+          <span class="polaroid-title">coming soon</span>
+          <span class="polaroid-artist mono">No. {{ song.rank }} · not out yet</span>
+          <span class="tape tape-polaroid" aria-hidden="true"></span>
+          <span class="rank-sticker" aria-label="Number {{ song.rank }}">{{ song.rank }}</span>
+        </div>
+        {% else %}
         <a class="polaroid" href="{{ song.url }}" style="--tilt: {{ song.tilt }}; --song: {{ song.ink }}">
           <span class="polaroid-photo">
             {% if song.square_img %}
@@ -51,6 +60,7 @@
           <span class="tape tape-polaroid" aria-hidden="true"></span>
           <span class="rank-sticker" aria-label="Number {{ song.rank }}">{{ song.rank }}</span>
         </a>
+        {% endif %}
       </li>
       {% endfor %}
     </ol>
@@ -67,6 +77,17 @@
     <ol class="wall wall-big">
       {% for song in top_ten %}
       <li>
+        {% if song.sealed %}
+        <div class="polaroid big sealed" style="--tilt: {{ song.tilt }}; --song: {{ song.ink }}">
+          <span class="polaroid-photo"><span class="sealed-mark" aria-hidden="true">??</span></span>
+          <span class="polaroid-caption">
+            <span class="polaroid-title">coming soon</span>
+            <span class="polaroid-artist mono">No. {{ song.rank }} · not out yet</span>
+          </span>
+          <span class="tape tape-polaroid" aria-hidden="true"></span>
+          <span class="rank-sticker" aria-label="Number {{ song.rank }}">{{ song.rank }}</span>
+        </div>
+        {% else %}
         <a class="polaroid big{% if song.rank <= 3 %} developing{% endif %}" href="{{ song.url }}" style="--tilt: {{ song.tilt }}; --song: {{ song.ink }}">
           <span class="polaroid-photo">
             {% if song.square_img %}
@@ -84,6 +105,7 @@
           <span class="tape tape-polaroid" aria-hidden="true"></span>
           <span class="rank-sticker" aria-label="Number {{ song.rank }}">{{ song.rank }}</span>
         </a>
+        {% endif %}
       </li>
       {% endfor %}
     </ol>

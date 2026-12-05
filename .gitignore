@@ -17,3 +17,4 @@ Thumbs.db
 # Private keys and Spotify login (never commit these)
 .env
 .spotify_token.json
+_test_site/

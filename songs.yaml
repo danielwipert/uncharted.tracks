@@ -1,16 +1,26 @@
 # Top 50 of 2026 — all the content for the site lives in this file.
 #
-# How to edit:
+# How the countdown works:
+#   - "countdown_at" is the lowest rank that's live. Every song from No. 50
+#     down to that number gets its page. Everything after it is a sealed
+#     "coming soon" polaroid on the wall, with no page and nothing hidden in the code.
+#   - To release the next song: add it below, then lower countdown_at by one.
+#     51 = nothing live yet. 1 = the whole list is out.
+#   - A song can sit here as a draft. It stays invisible until countdown_at reaches it.
+#
+# How to edit a song:
 #   - Each song starts with "- rank:".
-#   - Text in [square brackets] is a placeholder waiting for your writing.
 #   - For the essay, write normal paragraphs under "essay: |".
 #     Leave a blank line between paragraphs. Keep the two-space indent.
-#   - "photo" is optional. Leave it out and the site shows a red dotted placeholder.
+#   - "photo" is optional. Leave it out and the site shows a dotted placeholder.
+#
+# Stand-in songs for testing the design live in tests/songs_test.yaml.
 
 site:
   # true = a hidden preview: search engines are asked not to list the site.
   # Change to false on launch day.
   hidden_preview: true
+  countdown_at: 50
   year: 2026
   list_size: 50
   brand: "Uncharted Tracks"   # the publication; each year's list is an issue of it
@@ -19,76 +29,26 @@ site:
   editors_note: "[Two or three short lines about this year's list: what it is, how you picked them, and how to use the page.]"
 
 songs:
-  # NOTE: the ranks below are stand-ins for testing the design.
 
   - rank: 50
-    slug: something-else
-    title: "Something Else"
-    artist: "Joshua Burnside"
-    hometown: "Belfast, N. Ireland"
-    record_label: "Nettwerk"
-    release_month: "January"
-    genre_scene: "[GENRE / SCENE]"
-    photo: "img/photos/joshua-burnside.jpg"
-    photo_alt: "Joshua Burnside seated in an empty concert hall beside a guitar"
-    photo_credit: "Photo: courtesy of Nettwerk"
-    headline: "[Your headline goes here, big and loud]"
-    standfirst: "[One-sentence standfirst: the hook that makes someone want to read on.]"
-    pull_quote: "[Pull quote — one line of your own writing]"
+    slug: false-start
+    title: "False Start"
+    artist: "Ellur feat. Cai Alty"
+    hometown: "Halifax, England"
+    record_label: "Dance to the Radio"
+    release_month: "July"
+    duration: "3:46"
+    songwriters: "Ellur and Cai Alty"
+    # photo: "img/photos/ellur.jpg"   # add when we have one, with photo_alt and photo_credit
+    pull_quote: "It's a jolt in the arm, unlike hardly any other song I heard this year."
     essay: |
-      [Opening paragraph: where you were when this song found you, and the first thing that grabbed you about it.]
+      What strikes me most about "False Start" is the production. It's clean and full, and everything sits exactly where it should. Then it all pops at the same moment.
 
-      [Second paragraph: what the song is doing — the sound, the build, the moment it turns.]
+      The vocals are wonderful. Ellur and Cai Alty pass the lead back and forth, and that exchange is pretty intoxicating.
 
-      [Third paragraph: why it earned its spot this year, and who should hear it.]
-    duration: "3:00"
-    # "In their own words": a short quote from the artist (keep it under ~15 words),
-    # who it's from and where they said it. All optional.
-    quote: "There is something so comforting about Mulder and Scully's relationship."
-    quote_source: "Track notes for “Something Else,” via Atwood Magazine, March 2026"
-    quote_url: "https://atwoodmagazine.com/jbok-joshua-burnside-its-not-going-to-be-okay-album-interview-music-feature/"
-    # One line that hands the reader off to the next song (optional).
-    segue: "[One line that hands you off to the next song…]"
-    # Where to hear it. Leave any of these out and that row just won't show.
-    bandcamp_url: "https://joshuaburnside.bandcamp.com/track/something-else"
-    bandcamp_track_id: "1776485615"   # from the Bandcamp page's Share/Embed code; lets it play on the page
-    spotify_url: "https://open.spotify.com/track/1lkQ8iHP3XCcMX34D8Bb5M"
-    apple_music_url: "https://music.apple.com/us/album/something-else-single/1859041669?i=1859041670"
-    youtube_url: "https://www.youtube.com/watch?v=P5AS8OttXS4"
-    youtube_music_url: "https://music.youtube.com/browse/MPREb_QdVskPU39nI"
-
-  - rank: 49
-    slug: half-time
-    title: "Half Time"
-    artist: "Armlock"
-    hometown: "Melbourne, Australia"
-    record_label: "Run For Cover"
-    release_month: "September"
-    genre_scene: "[GENRE / SCENE]"
-    headline: "[Your headline goes here, big and loud]"
-    standfirst: "[One-sentence standfirst.]"
-    pull_quote: "[Pull quote]"
-    essay: |
-      [Opening paragraph.]
-
-      [Second paragraph.]
-    spotify_url: ""
-    apple_music_url: ""
-
-  - rank: 48
-    slug: big-feelings
-    title: "Big Feelings"
-    artist: "Mim Jensen"
-    hometown: "Christchurch, NZ"
-    record_label: "[Record label]"
-    release_month: "[Month]"
-    genre_scene: "[GENRE / SCENE]"
-    headline: "[Your headline goes here, big and loud]"
-    standfirst: "[One-sentence standfirst.]"
-    pull_quote: "[Pull quote]"
-    essay: |
-      [Opening paragraph.]
-
-      [Second paragraph.]
-    spotify_url: ""
-    apple_music_url: ""
+      It's a jolt in the arm, unlike hardly any other song I heard this year, and the perfect way to kick off this year's top songs countdown.
+    # Bandcamp: the single isn't there, so this is her latest album page.
+    bandcamp_url: "https://ellur.bandcamp.com/album/at-home-in-my-mind"
+    spotify_url: "https://open.spotify.com/track/5cdPGLAuSXeuEpG1nl4HCm"
+    apple_music_url: "https://music.apple.com/us/song/6782869337"
+    youtube_url: "https://www.youtube.com/watch?v=S-hH53JcQwA"

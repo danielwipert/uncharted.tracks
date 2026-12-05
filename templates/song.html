@@ -141,6 +141,10 @@
       <span><span class="mono small-bold">NEXT UP · NO. {{ song.next.rank }}</span><span class="next-title">{{ song.next.title }}</span><span class="mono keep-artist">{{ song.next.artist }}</span></span>
       <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M4 11h13M12 5l6 6-6 6"/></svg>
     </a>
+    {% elif song.coming_next %}
+    <div class="next-card is-sealed">
+      <span><span class="mono small-bold">NEXT UP · NO. {{ song.coming_next }}</span><span class="next-title">Coming soon</span><span class="mono keep-artist">Check back for the next one</span></span>
+    </div>
     {% endif %}
     <div class="keep-grid">
       {% if song.prev %}
@@ -171,6 +175,8 @@
     <a class="bar-all" href="{{ root }}"><span class="bar-all-word">ALL {{ total }}</span><span class="mono small soft-light">{{ song.rank }} / {{ total }}</span></a>
     {% if song.next %}
     <a class="bar-next" href="{{ root }}{{ song.next.url }}"><svg width="20" height="20" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M4 11h13M12 5l6 6-6 6"/></svg><span class="mono small-bold">NO. {{ song.next.rank }}</span><span class="bar-name">{{ song.next.title }}</span></a>
+    {% elif song.coming_next %}
+    <span class="bar-next is-sealed"><span class="mono small-bold">NO. {{ song.coming_next }}</span><span class="bar-name">soon</span></span>
     {% else %}<span></span>{% endif %}
   </nav>
 </div>

@@ -40,8 +40,32 @@ def load_data():
     """Read songs.yaml and return the site settings and the songs (sorted 50 -> 1)."""
     with open(DATA_FILE, encoding="utf-8") as f:
         data = yaml.safe_load(f)
-    songs = sorted(data["songs"], key=lambda s: s["rank"], reverse=True)
+    songs = sorted(data.get("songs") or [], key=lambda s: s["rank"], reverse=True)
     return data["site"], songs
+
+
+def live_songs(site, songs):
+    """The countdown: only songs ranked at or above countdown_at are live.
+    The rest are left out of the build completely, so nothing leaks."""
+    live_from = site.get("countdown_at", 1)
+    return [s for s in songs if s["rank"] >= live_from]
+
+
+def make_slots(site, live):
+    """One slot per rank, No. 50 down to No. 1: the live song, or a sealed
+    'coming soon' placeholder that carries only its number."""
+    by_rank = {s["rank"]: s for s in live}
+    slots = []
+    for i, rank in enumerate(range(site["list_size"], 0, -1)):
+        slot = by_rank.get(rank) or {"rank": rank, "sealed": True, "ink": ink_for(rank)}
+        slot["tilt"] = TILTS[i % len(TILTS)]
+        slots.append(slot)
+    return slots
+
+
+def ink_for(rank):
+    """Each song gets one print-shop ink, rotating by rank (No. 50 = red, 49 = mustard, ...)."""
+    return f"var(--ink-{INKS[(50 - rank) % len(INKS)]})"
 
 
 def check_songs(songs):
@@ -116,6 +140,8 @@ def add_extras(songs):
         # Next = the song after it (lower rank number, closer to No. 1).
         song["prev"] = songs[i - 1] if i > 0 else None
         song["next"] = songs[i + 1] if i < len(songs) - 1 else None
+        # The newest live song points at the sealed one after it.
+        song["coming_next"] = song["rank"] - 1 if song["next"] is None and song["rank"] > 1 else None
         song["url"] = f"song/{song['rank']}/"
         # "Belfast, N. Ireland" -> "Belfast" (fits on the record sticker).
         song["hometown_short"] = song["hometown"].split(",")[0].strip()
@@ -123,7 +149,7 @@ def add_extras(songs):
         # Each polaroid on the wall leans a little, in a repeating pattern.
         song["tilt"] = TILTS[i % len(TILTS)]
         # Each song gets one print-shop ink, rotating by rank (No. 50 = red, 49 = mustard, ...).
-        song["ink"] = f"var(--ink-{INKS[(50 - song['rank']) % len(INKS)]})"
+        song["ink"] = ink_for(song["rank"])
 
 
 INKS = ["red", "mustard", "teal", "pink", "cobalt", "olive", "tangerine", "sky", "violet", "mint"]
@@ -175,7 +201,8 @@ def report_missing(songs):
 
 
 def build():
-    site, songs = load_data()
+    site, all_songs = load_data()
+    songs = live_songs(site, all_songs)
     check_songs(songs)
     add_extras(songs)
 
@@ -194,7 +221,7 @@ def build():
     make_photos(songs)
 
     # Home page.
-    parts, top_ten = group_for_home(songs)
+    parts, top_ten = group_for_home(make_slots(site, songs))
     home = env.get_template("home.html").render(
         site=site, songs=songs, parts=parts, top_ten=top_ten, total=site["list_size"], root="")
     (OUTPUT / "index.html").write_text(home, encoding="utf-8")
@@ -215,6 +242,13 @@ def build():
     (OUTPUT / "robots.txt").write_text(robots, encoding="utf-8")
 
     print(f"Built {len(songs)} song pages + home page into {OUTPUT.name}/")
+    if songs:
+        print(f"  Live: No. {songs[0]['rank']} down to No. {songs[-1]['rank']}. The rest are sealed.")
+    else:
+        print("  Nothing live yet: every polaroid is sealed.")
+    waiting = len(all_songs) - len(songs)
+    if waiting:
+        print(f"  {waiting} song(s) in songs.yaml are waiting their turn (not built).")
     report_missing(songs)
 
 
