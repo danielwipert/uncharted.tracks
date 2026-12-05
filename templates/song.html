@@ -57,7 +57,7 @@
     </article>
 
     <section class="file-under">
-      <svg class="record" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Record label: {{ song.record_label }}, from {{ song.hometown }}, released {{ song.release_month }} {{ site.year }}">
+      <svg class="record" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Record label: {{ song.record_label }}, based in {{ song.home_base }}, released {{ song.release_month }} {{ site.year }}">
         <defs>
           <path id="arcTop" d="M 30 100 A 70 70 0 0 1 170 100"/>
           <path id="arcBot" d="M 24 100 A 76 76 0 0 0 176 100"/>
@@ -66,7 +66,7 @@
         <circle cx="100" cy="100" r="88" fill="var(--song)"/>
         <circle cx="100" cy="100" r="88" fill="none" stroke="var(--ink)" stroke-width="1" stroke-dasharray="2 3"/>
         <text class="record-label-name"><textPath href="#arcTop" startOffset="50%" text-anchor="middle">{{ song.record_label | upper }}</textPath></text>
-        <text class="record-small-bold"><textPath href="#arcBot" startOffset="50%" text-anchor="middle">FROM {{ song.hometown_short | upper }} · {{ song.release_month | upper }} {{ site.year }}</textPath></text>
+        <text class="record-small-bold"><textPath href="#arcBot" startOffset="50%" text-anchor="middle">BASED IN {{ song.home_base_short | upper }} · {{ song.release_month | upper }} {{ site.year }}</textPath></text>
         <circle cx="100" cy="100" r="7" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/>
         <text class="record-small" x="62" y="104" text-anchor="middle">SIDE A</text>
         <text class="record-small" x="138" y="104" text-anchor="middle">45 RPM</text>
@@ -76,7 +76,7 @@
       </svg>
       <dl class="file-list mono">
         <dt>FILE UNDER</dt>
-        <dd>{{ song.hometown }}</dd>
+        <dd>Based in {{ song.home_base }}</dd>
         <dd>{{ song.record_label }}</dd>
         <dd class="soft">Released {{ song.release_month }} {{ site.year }}</dd>
         {% if song.songwriters %}<dd class="soft">Written by {{ song.songwriters }}</dd>{% endif %}

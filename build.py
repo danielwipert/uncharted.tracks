@@ -31,7 +31,7 @@ WEAR_TEXTURE = STATIC / "img" / "wear.png"
 
 # Every song must have these. Anything else (photo, songwriters...) is optional.
 REQUIRED_FIELDS = [
-    "rank", "slug", "title", "artist", "hometown", "record_label",
+    "rank", "slug", "title", "artist", "home_base", "record_label",
     "release_month", "essay",
 ]
 
@@ -159,8 +159,8 @@ def add_extras(songs):
         # The newest live song points at the sealed one after it.
         song["coming_next"] = song["rank"] - 1 if song["next"] is None and song["rank"] > 1 else None
         song["url"] = f"song/{song['rank']}/"
-        # "Belfast, N. Ireland" -> "Belfast" (fits on the record sticker).
-        song["hometown_short"] = song["hometown"].split(",")[0].strip()
+        # Home base = where the artist is based now. "New York, NY" -> "New York" (fits on the record sticker).
+        song["home_base_short"] = song["home_base"].split(",")[0].strip()
         song["listen"] = listen_rows(song)
         # Each polaroid on the wall leans a little, in a repeating pattern.
         song["tilt"] = TILTS[i % len(TILTS)]

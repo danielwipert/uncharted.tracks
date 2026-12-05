@@ -29,7 +29,7 @@ songs:
     slug: something-else
     title: "Something Else"
     artist: "Joshua Burnside"
-    hometown: "Belfast, N. Ireland"
+    home_base: "Belfast, N. Ireland"
     record_label: "Nettwerk"
     release_month: "January"
     genre_scene: "[GENRE / SCENE]"
@@ -65,7 +65,7 @@ songs:
     slug: half-time
     title: "Half Time"
     artist: "Armlock"
-    hometown: "Melbourne, Australia"
+    home_base: "Melbourne, Australia"
     record_label: "Run For Cover"
     release_month: "September"
     genre_scene: "[GENRE / SCENE]"
@@ -83,7 +83,7 @@ songs:
     slug: big-feelings
     title: "Big Feelings"
     artist: "Mim Jensen"
-    hometown: "Christchurch, NZ"
+    home_base: "Christchurch, NZ"
     record_label: "[Record label]"
     release_month: "[Month]"
     genre_scene: "[GENRE / SCENE]"
