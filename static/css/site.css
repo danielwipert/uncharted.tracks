@@ -347,3 +347,8 @@ a.segue:hover, a.segue:focus-visible { text-decoration: underline; text-decorati
   .file-under { gap: 10px; }
 }
 .radar-back { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Rank stickers stick out past the polaroid edge on purpose; keep them from
+   causing sideways scrolling on in-between screen sizes. */
+@media (max-width: 639px) { .wall-part, .top-ten { padding: 0 20px; } }
+html { overflow-x: clip; }
