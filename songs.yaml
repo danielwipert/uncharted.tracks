@@ -194,6 +194,10 @@ songs:
     release_month: "February"
     duration: "3:06"
     songwriters: "Anna Graves and Davis Naish"
+    photo: "img/photos/anna-graves.jpg"
+    photo_focus_y: 0.4
+    photo_alt: "Anna Graves in a denim jacket, hair blowing, riding in a pickup bed down a snowy rural road"
+    photo_credit: "Photo: Josefine Cardoni"
     pull_quote: "Under all the fancy packaging and slick production, there's still a really good song here."
     essay: |
       "Ashes & Smoke" is squarely in my wheelhouse: a female singer-songwriter with an acoustic guitar. That's most of my list so far, and it may well be most of what's left.
