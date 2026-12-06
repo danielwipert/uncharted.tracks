@@ -1,20 +1,17 @@
+
 # Built site (GitHub builds it fresh on every push)
-_site/
-
-# Saved copies of the faded photos, so rebuilds are quick
-.cache/
-
-# Python
-__pycache__/
-*.pyc
-.venv/
-venv/
-
 # OS clutter
-.DS_Store
-Thumbs.db
-
 # Private keys and Spotify login (never commit these)
+# Python
+# Saved copies of the faded photos, so rebuilds are quick
+*.pyc
+.DS_Store
+.cache/
 .env
 .spotify_token.json
+.venv/
+Thumbs.db
+__pycache__/
+_site/
 _test_site/
+venv/
