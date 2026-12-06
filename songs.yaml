@@ -20,7 +20,7 @@ site:
   # true = a hidden preview: search engines are asked not to list the site.
   # Change to false on launch day.
   hidden_preview: false
-  countdown_at: 46
+  countdown_at: 45
   url: "https://unchartedtracks.danielwipert.com"   # used for link previews (Facebook, iMessage, etc.)
   year: 2026
   list_size: 50
@@ -156,3 +156,29 @@ songs:
     spotify_url: "https://open.spotify.com/track/1fCJfXJrCCBGnM2qFpg7Xi"
     apple_music_url: "https://music.apple.com/us/song/1883157185"
     youtube_url: "https://www.youtube.com/watch?v=RlJftK88BrI"
+
+  - rank: 45
+    slug: two-elevens
+    title: "Two elevens"
+    artist: "Lizzy McAlpine"
+    home_base: "Los Angeles, CA"
+    home_via: "Philadelphia"
+    home_sticker: "L.A. VIA PHILLY"   # shorter, so it fits the curve of the record sticker
+    record_label: "Indigo Blue/RCA"
+    release_month: "September"
+    duration: "3:55"
+    songwriters: "Lizzy McAlpine"
+    photo: "img/photos/lizzy-mcalpine.jpg"
+    photo_focus_y: 0.18
+    photo_alt: "Lizzy McAlpine perched on a chrome chair in a black top and brown skirt, glancing sideways"
+    photo_credit: "Photo courtesy of RCA Records"
+    pull_quote: "It's almost like hearing somebody sing to you through the wind."
+    essay: |
+      "Two elevens" feels like a cool summer breeze hitting you around 8 o'clock at night, just as the sun is setting.
+
+      There's an ease and a swinging flow to the whole thing, with a quiet, beautiful, confessional vocal playing over it. It's almost like hearing somebody sing to you through the wind. The production is gorgeous too, and it captures her vocal performance so well.
+
+      Definitely one of the most lush and joyfully indolent songs of the year.
+    spotify_url: "https://open.spotify.com/track/5eyA1FEEE0pMazqeAA3AYD"
+    apple_music_url: "https://music.apple.com/us/song/6791793751"
+    youtube_url: "https://www.youtube.com/watch?v=Razop7rZCaw"

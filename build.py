@@ -206,6 +206,10 @@ def add_extras(songs):
         if song["home_base"].strip().lower() == "unknown":
             song["home_line"] = "Home base unknown"          # File Under list
             song["home_sticker"] = "HOME BASE UNKNOWN"       # record sticker, Instagram image
+        elif song.get("home_via"):
+            # "Los Angeles via Philadelphia": where they are now, and where they came from.
+            song["home_line"] = f"Based in {song['home_base_short']}, via {song['home_via']}"
+            song.setdefault("home_sticker", f"{song['home_base_short'].upper()} VIA {song['home_via'].upper()}")
         else:
             song["home_line"] = f"Based in {song['home_base']}"
             song["home_sticker"] = f"BASED IN {song['home_base_short'].upper()}"
