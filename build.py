@@ -111,11 +111,13 @@ def youtube_embed(url):
     return f"https://www.youtube-nocookie.com/embed/{m.group(1)}" if m else ""
 
 
-def bandcamp_embed(track_id):
-    """Bandcamp's player needs the track's number (from its Share/Embed code)."""
-    if not track_id:
+def bandcamp_embed(track_id, album_id=None):
+    """Bandcamp's player needs the track's number (from its Share/Embed code).
+    A one-track release that Bandcamp files as an "album" uses album_id instead."""
+    if not track_id and not album_id:
         return ""
-    return (f"https://bandcamp.com/EmbeddedPlayer/track={track_id}/size=large/"
+    which = f"track={track_id}" if track_id else f"album={album_id}"
+    return (f"https://bandcamp.com/EmbeddedPlayer/{which}/size=large/"
             "bgcol=f2ede3/linkcol=f46f52/tracklist=false/artwork=small/transparent=true/")
 
 
@@ -123,7 +125,7 @@ def listen_rows(song):
     """The rows of the cassette insert, in order. Services without a link are skipped.
     'embed' = plays on the page when tapped; no embed = opens the service instead."""
     services = [
-        ("Bandcamp", song.get("bandcamp_url"), bandcamp_embed(song.get("bandcamp_track_id")), 120, "buy it", True),
+        ("Bandcamp", song.get("bandcamp_url"), bandcamp_embed(song.get("bandcamp_track_id"), song.get("bandcamp_album_id")), 120, "buy it", True),
         ("Spotify", song.get("spotify_url"), spotify_embed(song.get("spotify_url")), 152, "", False),
         ("Apple Music", song.get("apple_music_url"), apple_embed(song.get("apple_music_url")), 175, "", False),
         ("YouTube", song.get("youtube_url"), youtube_embed(song.get("youtube_url")), 0, "video", False),
@@ -260,7 +262,7 @@ def report_missing(songs):
             todo.append("photo")
         if not song["listen"]:
             todo.append("listening links")
-        elif song.get("bandcamp_url") and not song.get("bandcamp_track_id"):
+        elif song.get("bandcamp_url") and not (song.get("bandcamp_track_id") or song.get("bandcamp_album_id")):
             todo.append("bandcamp_track_id (so Bandcamp plays on the page)")
         if "[" in song["essay"]:
             todo.append("writing")

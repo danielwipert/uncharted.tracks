@@ -20,7 +20,7 @@ site:
   # true = a hidden preview: search engines are asked not to list the site.
   # Change to false on launch day.
   hidden_preview: false
-  countdown_at: 45
+  countdown_at: 44
   url: "https://unchartedtracks.danielwipert.com"   # used for link previews (Facebook, iMessage, etc.)
   year: 2026
   list_size: 50
@@ -184,3 +184,25 @@ songs:
     spotify_url: "https://open.spotify.com/track/5eyA1FEEE0pMazqeAA3AYD"
     apple_music_url: "https://music.apple.com/us/song/6791793751"
     youtube_url: "https://www.youtube.com/watch?v=Razop7rZCaw"
+
+  - rank: 44
+    slug: ashes-and-smoke
+    title: "Ashes & Smoke"
+    artist: "Anna Graves"
+    home_base: "Minnesota"
+    record_label: "Rounder Records"
+    release_month: "February"
+    duration: "3:06"
+    songwriters: "Anna Graves and Davis Naish"
+    pull_quote: "Under all the fancy packaging and slick production, there's still a really good song here."
+    essay: |
+      "Ashes & Smoke" is squarely in my wheelhouse: a female singer-songwriter with an acoustic guitar. That's most of my list so far, and it may well be most of what's left.
+
+      This one has almost a country feel, which is funny, since Anna Graves is from Minnesota, and so is our next artist, with a starkly different style. Here we get a meat-and-potatoes, three-chords-and-the-truth song. There are pop sensibilities, of course: a dash of the Nashville sound and a dash of 2010s pop maximalism. But it never loses its country core, that Hank Williams core.
+
+      That's what shines through more than anything. Under all the fancy packaging and slick production, there's still a really good song here.
+    bandcamp_url: "https://annagraves.bandcamp.com/album/ashes-smoke"
+    bandcamp_album_id: "4073205558"   # one-track release that Bandcamp files as an album
+    spotify_url: "https://open.spotify.com/track/5z4vkBqAyhYRksxBdaFRYP"
+    apple_music_url: "https://music.apple.com/us/song/1871026508"
+    youtube_url: "https://www.youtube.com/watch?v=n90qajAa6oQ"
