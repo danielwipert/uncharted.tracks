@@ -352,3 +352,8 @@ a.segue:hover, a.segue:focus-visible { text-decoration: underline; text-decorati
    causing sideways scrolling on in-between screen sizes. */
 @media (max-width: 639px) { .wall-part, .top-ten { padding: 0 20px; } }
 html { overflow-x: clip; }
+
+/* Keep polaroid titles clear of the round rank sticker (long titles wrap instead). */
+.polaroid-title { padding-right: 40px; }
+.polaroid.big .polaroid-title { padding-right: 70px; }
+@media (min-width: 1024px) { .polaroid-title { padding-right: 48px; } .polaroid.big .polaroid-title { padding-right: 92px; } }

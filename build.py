@@ -150,6 +150,21 @@ def smart_quotes(text):
 TEXT_FIELDS = ["title", "artist", "essay", "pull_quote", "quote", "segue", "photo_alt"]
 
 
+def record_title_lines(title, max_chars=16):
+    """Split a long title into two lines so it fits inside the record label."""
+    if len(title) <= max_chars:
+        return [title]
+    words = title.split()
+    best = [title]
+    best_gap = None
+    for i in range(1, len(words)):
+        a, b = " ".join(words[:i]), " ".join(words[i:])
+        gap = abs(len(a) - len(b))
+        if best_gap is None or gap < best_gap:
+            best, best_gap = [a, b], gap
+    return best
+
+
 def load_listeners():
     """Monthly listeners for each Spotify track, from the track database."""
     if not MASTER_FILE.exists():
@@ -187,6 +202,7 @@ def add_extras(songs):
         song["url"] = f"song/{song['rank']}/"
         # Home base = where the artist is based now. "New York, NY" -> "New York" (fits on the record sticker).
         song["home_base_short"] = song["home_base"].split(",")[0].strip()
+        song["record_title_lines"] = record_title_lines(song["title"])
         if song["home_base"].strip().lower() == "unknown":
             song["home_line"] = "Home base unknown"          # File Under list
             song["home_sticker"] = "HOME BASE UNKNOWN"       # record sticker, Instagram image
