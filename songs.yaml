@@ -20,7 +20,7 @@ site:
   # true = a hidden preview: search engines are asked not to list the site.
   # Change to false on launch day.
   hidden_preview: false
-  countdown_at: 47
+  countdown_at: 46
   url: "https://unchartedtracks.danielwipert.com"   # used for link previews (Facebook, iMessage, etc.)
   year: 2026
   list_size: 50
@@ -132,3 +132,27 @@ songs:
     spotify_url: "https://open.spotify.com/track/2mmRj1egR3rhLwfpUZazfv"
     apple_music_url: "https://music.apple.com/us/song/6772278572"
     youtube_url: "https://www.youtube.com/watch?v=U4MrQ8RZ2pQ"
+
+  - rank: 46
+    slug: it-gets-old-and-i-get-older
+    title: "it gets old and i get older"
+    artist: "yeongseo"
+    home_base: "Unknown"
+    record_label: "Self-released"
+    release_month: "March"
+    duration: "2:31"
+    songwriters: "yeongseo"
+    photo: "img/photos/yeongseo.jpg"
+    photo_focus_y: 0.55
+    photo_alt: "A hand holding a red and green apple over sunlit grass, a long shadow stretching behind"
+    photo_credit: "Single artwork courtesy of yeongseo"
+    pull_quote: "It sits right in the pocket the entire time, like riding in the pipe of a wave."
+    essay: |
+      It's fascinating how far shoegaze has come. It popped off in the UK in the late '80s and early '90s, had a small scene here on American college radio, and then mostly died off by the mid-to-late '90s. It lay dormant for a long time. The revival didn't really start until the 2010s, and it wasn't until the end of that decade that shoegaze broke into the mainstream. Now, at least among people who like alternative rock, the average listener is far more likely to love a shoegaze band than they were 10 or 20 years ago.
+
+      The catch is that there's a lot of derivative shoegaze out there. The style is easy to imitate: grab a reverb pedal and a delay pedal, add big booming drums that sound like they're in a cavern, and you're most of the way there.
+
+      What I love about "it gets old and i get older" is that it never does the thing bad shoegaze does. It has all the mile markers, but it never gets overly bombastic, grandiose or majestic. It sits right in the pocket the entire time, never giving too much or too little, like riding in the pipe of a wave. Just a wonderful track.
+    spotify_url: "https://open.spotify.com/track/1fCJfXJrCCBGnM2qFpg7Xi"
+    apple_music_url: "https://music.apple.com/us/song/1883157185"
+    youtube_url: "https://www.youtube.com/watch?v=RlJftK88BrI"

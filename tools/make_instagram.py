@@ -82,7 +82,7 @@ def ink_hex(song):
 
 
 def page_for(song, site):
-    meta_bits = [f"BASED IN {song['home_base_short'].upper()}"]
+    meta_bits = [song["home_sticker"]]
     if song.get("record_label"):
         meta_bits.append(song["record_label"].upper())
     photo = (build.OUTPUT / song["cover_img"]).as_uri() if song.get("cover_img") else ""

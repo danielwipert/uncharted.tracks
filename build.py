@@ -187,6 +187,12 @@ def add_extras(songs):
         song["url"] = f"song/{song['rank']}/"
         # Home base = where the artist is based now. "New York, NY" -> "New York" (fits on the record sticker).
         song["home_base_short"] = song["home_base"].split(",")[0].strip()
+        if song["home_base"].strip().lower() == "unknown":
+            song["home_line"] = "Home base unknown"          # File Under list
+            song["home_sticker"] = "HOME BASE UNKNOWN"       # record sticker, Instagram image
+        else:
+            song["home_line"] = f"Based in {song['home_base']}"
+            song["home_sticker"] = f"BASED IN {song['home_base_short'].upper()}"
         song["listen"] = listen_rows(song)
         # Each polaroid on the wall leans a little, in a repeating pattern.
         song["tilt"] = TILTS[i % len(TILTS)]
