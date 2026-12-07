@@ -145,15 +145,16 @@ def blend_screen(base, color):
 # ---------------------------------------------------------------------------
 # Cropping
 # ---------------------------------------------------------------------------
-def crop_to(img, size, focus_y):
+def crop_to(img, size, focus_y, focus_x=0.5):
     """Crop to the target shape (like object-fit: cover), then resize.
-    focus_y: 0 = keep the top, 0.5 = middle, 1 = bottom."""
+    focus_y: 0 = keep the top, 0.5 = middle, 1 = bottom.
+    focus_x: 0 = keep the left, 0.5 = middle, 1 = right (for wide photos with the subject off-center)."""
     target_w, target_h = size
     src_w, src_h = img.size
     scale = max(target_w / src_w, target_h / src_h)
     new_w, new_h = round(src_w * scale), round(src_h * scale)
     img = img.resize((new_w, new_h), Image.LANCZOS)
-    left = (new_w - target_w) // 2
+    left = round((new_w - target_w) * focus_x)
     top = round((new_h - target_h) * focus_y)
     return img.crop((left, top, left + target_w, top + target_h))
 
@@ -209,7 +210,7 @@ def fade(img, wear):
     return out.convert("RGB")
 
 
-def make_treated_photos(src, out_dir, slug, wear_path, cache_dir, focus_y=0.25):
+def make_treated_photos(src, out_dir, slug, wear_path, cache_dir, focus_y=0.25, focus_x=0.5):
     """Make the cover and square copies of one photo. Returns their file names.
     Finished images are cached, so unchanged photos aren't redone on every build."""
     src = Path(src)
@@ -221,7 +222,7 @@ def make_treated_photos(src, out_dir, slug, wear_path, cache_dir, focus_y=0.25):
     # The fingerprint changes whenever the photo, the worn texture or the recipe changes,
     # so browsers never show an old copy.
     source_hash = hashlib.md5(src.read_bytes() + Path(wear_path).read_bytes()
-                              + f"{RECIPE_VERSION}-{focus_y}".encode()).hexdigest()[:10]
+                              + f"{RECIPE_VERSION}-{focus_y}-{focus_x}".encode()).hexdigest()[:10]
     names = {}
     wear = None
     original = None
@@ -232,7 +233,7 @@ def make_treated_photos(src, out_dir, slug, wear_path, cache_dir, focus_y=0.25):
             if original is None:
                 original = Image.open(src).convert("RGB")
                 wear = Image.open(wear_path).convert("RGBA")
-            treated = fade(crop_to(original, size, focus_y), wear)
+            treated = fade(crop_to(original, size, focus_y, focus_x), wear)
             treated.save(cached, quality=82, optimize=True, progressive=True)
         (out_dir / name).write_bytes(cached.read_bytes())
         names[kind] = name

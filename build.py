@@ -214,7 +214,7 @@ def add_extras(songs):
             song.setdefault("home_sticker", f"{song['home_base_short'].upper()} VIA {song['home_via'].upper()}")
         else:
             song["home_line"] = f"Based in {song['home_base']}"
-            song["home_sticker"] = f"BASED IN {song['home_base_short'].upper()}"
+            song.setdefault("home_sticker", f"BASED IN {song['home_base_short'].upper()}")
         song["listen"] = listen_rows(song)
         # Each polaroid on the wall leans a little, in a repeating pattern.
         song["tilt"] = TILTS[i % len(TILTS)]
@@ -249,6 +249,7 @@ def make_photos(songs):
         names = make_treated_photos(
             STATIC / song["photo"], out_dir, song["slug"], WEAR_TEXTURE, PHOTO_CACHE,
             focus_y=song.get("photo_focus_y", 0.25),
+            focus_x=song.get("photo_focus_x", 0.5),
         )
         song["cover_img"] = f"static/img/treated/{names['cover']}"
         song["square_img"] = f"static/img/treated/{names['square']}"

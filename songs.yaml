@@ -20,7 +20,7 @@ site:
   # true = a hidden preview: search engines are asked not to list the site.
   # Change to false on launch day.
   hidden_preview: false
-  countdown_at: 44
+  countdown_at: 43
   url: "https://unchartedtracks.danielwipert.com"   # used for link previews (Facebook, iMessage, etc.)
   year: 2026
   list_size: 50
@@ -210,3 +210,29 @@ songs:
     spotify_url: "https://open.spotify.com/track/5z4vkBqAyhYRksxBdaFRYP"
     apple_music_url: "https://music.apple.com/us/song/1871026508"
     youtube_url: "https://www.youtube.com/watch?v=n90qajAa6oQ"
+
+  - rank: 43
+    slug: catch-me
+    title: "Catch Me"
+    artist: "Ber"
+    home_base: "Minneapolis, MN"
+    home_sticker: "BASED IN MPLS"
+    record_label: "Nettwerk"
+    release_month: "September"
+    duration: "2:49"
+    songwriters: "Berit Dybing and Austin Ward"
+    photo: "img/photos/ber.jpg"
+    photo_focus_y: 0.3
+    photo_focus_x: 0.72
+    photo_alt: "Ber lounging sideways in a red velvet armchair, sneakers up, smiling at the camera"
+    photo_credit: "Press photo"   # TODO: confirm the photographer
+    pull_quote: "It's like a seven-layer salad: it's fucking delicious."
+    essay: |
+      Another Minnesota singer-songwriter with a similar vision to Anna Graves, but Ber takes a very different path. Where Graves adds dashes of 2010s pop maximalism, Ber goes all in, with bombastic, high-fidelity production. The song actually gets a little lost in all the layers. But it's like a seven-layer salad: it's fucking delicious.
+
+      Ber cites stomp-clap as a big influence from high school, which shouldn't be that surprising. When I first heard her music, I snobbily thought, "This is a bit on the nose." It is, but that's actually a strength of her work.
+
+      I was never a huge fan of 2010s pop maximalism, because it was often more about flashing upper-middle-class gang signs than making great music. This is great music, and it's maximalist. Ber uses the tools to get the song where it needs to go.
+    spotify_url: "https://open.spotify.com/track/26RmD3OjP17QWBpVVw821N"
+    apple_music_url: "https://music.apple.com/us/album/catch-me-single/6804865650"
+    youtube_url: "https://www.youtube.com/watch?v=fHb0YejXVcU"
