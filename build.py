@@ -32,7 +32,7 @@ PHOTO_CACHE = ROOT / ".cache" / "photos"
 MASTER_FILE = ROOT / "data" / "master.csv"
 
 # "Under the radar" badge: artists below this many Spotify monthly listeners.
-UNDER_RADAR_LIMIT = 10_000
+UNDER_RADAR_LIMIT = 50_000
 WEAR_TEXTURE = STATIC / "img" / "wear.png"
 
 # Every song must have these. Anything else (photo, songwriters...) is optional.
@@ -282,6 +282,7 @@ def build():
         autoescape=select_autoescape(["html"]),
     )
     # A fingerprint of the stylesheet, so browsers load fresh styles whenever they change.
+    env.globals["radar_limit"] = f"{UNDER_RADAR_LIMIT:,}"
     env.globals["css_version"] = hashlib.md5((STATIC / "css" / "site.css").read_bytes()).hexdigest()[:8]
 
     # Start from an empty output folder each time.
@@ -307,7 +308,7 @@ def build():
         html = song_template.render(site=site, song=song, total=site["list_size"], root="../../")
         (page_dir / "index.html").write_text(html, encoding="utf-8")
 
-    # "Under the radar" page: every live song by an artist under 10K monthly listeners.
+    # "Under the radar" page: every live song by an artist under 50K monthly listeners.
     radar_dir = OUTPUT / "under-the-radar"
     radar_dir.mkdir()
     radar_songs = [s for s in songs if s["under_radar"]]
