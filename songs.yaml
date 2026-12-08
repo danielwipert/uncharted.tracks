@@ -267,3 +267,20 @@ songs:
     apple_music_url: "https://music.apple.com/us/song/1886796619"
     youtube_url: "https://www.youtube.com/watch?v=NIRhhQzXMVM"
 
+  - rank: 41
+    slug: crash
+    title: "Crash"
+    artist: "Bay Faction"
+    home_base: "Boston, MA"
+    record_label: "VERSION III"
+    release_month: "January"
+    duration: "4:48"
+    songwriters: "James McDermott"
+    pull_quote: "[pull quote to come]"
+    essay: |
+      [Dan's write-up to come]
+    bandcamp_url: "https://bayfaction.bandcamp.com/music"
+    spotify_url: "https://open.spotify.com/track/6jynCLx09QdziahVcS3HQ3"
+    apple_music_url: "https://music.apple.com/us/song/1867742151"
+    youtube_url: "https://www.youtube.com/watch?v=K9g8lLTmaqM"
+
