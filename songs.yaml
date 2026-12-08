@@ -20,7 +20,7 @@ site:
   # true = a hidden preview: search engines are asked not to list the site.
   # Change to false on launch day.
   hidden_preview: false
-  countdown_at: 43
+  countdown_at: 42
   url: "https://unchartedtracks.danielwipert.com"   # used for link previews (Facebook, iMessage, etc.)
   year: 2026
   list_size: 50
@@ -246,6 +246,10 @@ songs:
     release_month: "March"
     duration: "4:20"
     songwriters: "Sohvi Nwanokwale, Preston Kra, Max Hollenbeck and Jack Manning"
+    photo: "img/photos/for-opal.jpg"
+    photo_focus_y: 0.3
+    photo_alt: "For Opal, three bandmates standing on a New York street corner in front of a fire-escape building and a sticker-covered box"
+    photo_credit: "Photo: Tori McGraw"
     pull_quote: "That power is so undeniable that I can't not listen to it."
     essay: |
       This song has drifted on and off my list since I first heard it a couple of months ago. I'm pretty sure it was another Instagram find.
