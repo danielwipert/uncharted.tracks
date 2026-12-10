@@ -1,0 +1,87 @@
+# Handoff — Uncharted Tracks · Top 50 of 2026
+
+**Read this first at the start of every session. Update it at the end of every session.**
+
+Last updated: 2026-12-09
+
+---
+
+## 1. Where we are right now
+
+| Item | Status |
+| --- | --- |
+| Live on the site | No. 50 down to No. 42 (`countdown_at: 42` in `songs.yaml`) |
+| Next song | **No. 41, "Crash" by Bay Faction** (hidden draft, already in `songs.yaml`) |
+| No. 41 still needs | Dan's write-up (rough notes are fine) and a photo plus who took it |
+| No. 41 facts already in | Boston, MA · VERSION III · January · 4:48 · written by James McDermott · links for Bandcamp (band's music page, song isn't on Bandcamp, so no player), Spotify, Apple Music, YouTube |
+| Open loose ends | None. (No. 44 Anna Graves photo checked and approved by Dan on 2026-12-09.) |
+
+### Released so far
+
+| No. | Song | Artist |
+| --- | --- | --- |
+| 50 | False Start | Ellur (feat. Cai Alty) |
+| 49 | good fight | min.a |
+| 48 | Autofill | Holly Munro |
+| 47 | Grenadine | Sorcha Richardson |
+| 46 | it gets old and i get older | yeongseo |
+| 45 | Two elevens | Lizzy McAlpine |
+| 44 | Ashes & Smoke | Anna Graves |
+| 43 | Catch Me | Ber |
+| 42 | Fable | For Opal |
+
+---
+
+## 2. Key facts
+
+- **Live site:** https://unchartedtracks.danielwipert.com (song pages at `/song/<rank>/`)
+- **Repo:** danielwipert/uncharted.tracks. Every push to `main` builds and publishes through GitHub Actions to GitHub Pages.
+- **DNS:** Cloudflare CNAME to danielwipert.github.io, DNS only. No `www`.
+- **Ranking lives in:** Dan's Spotify ranking playlist. Dan tells Claude which song is next. He sometimes reshuffles.
+- **Instagram images go to:** Google Drive folder "Top 50 of 2026 - Instagram" (folder id `1MqRbyv7gGtIQOzMWI2RQ3iNgjRikMc8R`), named like `No 42 - Fable - For Opal.png`.
+- **Full decision log:** [decisions.md](decisions.md). Design spec: [spec.md](spec.md). Data setup: [track-database.md](track-database.md).
+
+---
+
+## 3. Rules Dan has set (don't break these)
+
+- **Strict countdown.** No. 50 first, then 49, 48 … down to No. 1. Never out of order.
+- **One song at a time**, whenever Dan has spare time.
+- **Real artist photos only.** No single/album cover art as the main photo unless nothing else exists.
+- **Claude can't download photos of real people.** Dan uploads the photo and says who took it.
+- **"Home base", not "hometown".** Where the artist lives now. Use "Home base unknown" if we can't find it.
+- **Essays stay very close to Dan's own words.** Keep his profanity. Add band background only when he asks.
+- **Bandcamp link on every song** where possible (artists earn more there).
+- **"Under the radar" badge** for artists under 50K Spotify monthly listeners (`UNDER_RADAR_LIMIT` in `build.py`). The number itself is never shown.
+- **Don't call the site a "zine".**
+- **Decisions:** one at a time, options A/B/C, one recommended. Dan answers with a single letter. Watch for "B… actually the last one" corrections.
+
+---
+
+## 4. Per-song workflow
+
+1. **Fact card.** Look the song up in `data/master.csv` (keyed by `spotify_track_id`) and `data/research.csv`. Check the song's Bandcamp page with WebFetch for location, credits and the numeric `bandcamp_track_id` or `bandcamp_album_id`.
+2. **Dan checks the facts** and corrects anything wrong.
+3. **Dan gives rough thoughts.** Claude drafts a 2–4 paragraph essay plus a pull quote. Dan approves or edits.
+4. **Dan uploads a photo** and gives the credit. Save it as `static/img/photos/<artist-slug>.jpg`. Add `photo`, `photo_alt`, `photo_credit` (and `photo_focus_x` if the subject is off-center). `photos.py` applies the faded look automatically.
+5. **Release it.** Lower `countdown_at` by one in `songs.yaml`. Run `python3 build.py` to check for errors.
+6. **Instagram image.** `python3 tools/make_instagram.py <rank>` writes `static/instagram/<rank>.png`. Look at it, send it to Dan in chat, and upload it to the Drive folder.
+7. **Log it.** Add a row to `docs/decisions.md`, then update section 1 of this file.
+8. **Push.** `git -c push.negotiate=true push origin HEAD:main`, wait about a minute, then `gh run list --repo danielwipert/uncharted.tracks --limit 1` to confirm the build passed. Open the live page to check it.
+
+A song can sit in `songs.yaml` as a hidden draft. It stays invisible until `countdown_at` reaches its rank.
+
+---
+
+## 5. Opening and closing a session
+
+**Opening:**
+1. Clone the repo (`git clone --depth 1 https://github.com/danielwipert/uncharted.tracks`).
+2. Read this file, section 1 first.
+3. Tell Dan where things stand and what the next song needs.
+
+**Closing (before the session ends, even if a song is only half done):**
+1. Save any half-finished song as a hidden draft in `songs.yaml`.
+2. Update section 1 of this file: what's live, what's next, what's still missing, any loose ends.
+3. Change the "Last updated" date at the top.
+4. Commit and push.

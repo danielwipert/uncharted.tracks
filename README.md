@@ -2,6 +2,7 @@
 
 Dan Wipert's top 50 songs of the year, as a zine-style website: a polaroid collage wall that opens into a magazine profile for each song.
 
+- **Start here (handoff, read first each session):** [docs/handoff.md](docs/handoff.md)
 - **Spec:** [docs/spec.md](docs/spec.md)
 - **Decisions so far:** [docs/decisions.md](docs/decisions.md)
 - **Track database (Spotify pull, setup steps):** [docs/track-database.md](docs/track-database.md)
