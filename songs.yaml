@@ -20,7 +20,7 @@ site:
   # true = a hidden preview: search engines are asked not to list the site.
   # Change to false on launch day.
   hidden_preview: false
-  countdown_at: 42
+  countdown_at: 41
   url: "https://unchartedtracks.danielwipert.com"   # used for link previews (Facebook, iMessage, etc.)
   year: 2026
   list_size: 50
@@ -276,6 +276,9 @@ songs:
     release_month: "April"
     duration: "4:48"
     songwriters: "James McDermott"
+    photo: "img/photos/bay-faction.jpg"
+    photo_alt: "Black-and-white photo of the three members of Bay Faction against a dark backdrop, one holding a lit lighter"
+    photo_credit: "Photo: Jennifer Usovicz"
     pull_quote: "The loudness here is not a weapon; it is an aesthetic."
     essay: |
       Bay Faction's new EP, Year of the Dog, lands like a right hook. Only a few bands have two songs in my top 50, and Bay Faction is one of them, both off this same EP.

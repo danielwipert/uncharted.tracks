@@ -10,10 +10,8 @@ Last updated: 2026-12-09
 
 | Item | Status |
 | --- | --- |
-| Live on the site | No. 50 down to No. 42 (`countdown_at: 42` in `songs.yaml`) |
-| Next song | **No. 41, "Crash" by Bay Faction** (hidden draft, already in `songs.yaml`) |
-| No. 41 still needs | A photo plus who took it (essay and pull quote are done) |
-| No. 41 facts already in | Boston, MA · VERSION III · April (EP: Year of the Dog) · 4:48 · written by James McDermott · links for Bandcamp (band's music page, song isn't on Bandcamp, so no player), Spotify, Apple Music, YouTube |
+| Live on the site | No. 50 down to No. 41 (`countdown_at: 41` in `songs.yaml`) |
+| Next song | **No. 40** (Dan names it from his Spotify ranking playlist). Note: Bay Faction has a second song, also from the Year of the Dog EP, higher up the list |
 | Open loose ends | None. (No. 44 Anna Graves photo checked and approved by Dan on 2026-12-09.) |
 
 ### Released so far
@@ -29,6 +27,7 @@ Last updated: 2026-12-09
 | 44 | Ashes & Smoke | Anna Graves |
 | 43 | Catch Me | Ber |
 | 42 | Fable | For Opal |
+| 41 | Crash | Bay Faction |
 
 ---
 
