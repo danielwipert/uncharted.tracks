@@ -12,8 +12,8 @@ Last updated: 2026-12-09
 | --- | --- |
 | Live on the site | No. 50 down to No. 42 (`countdown_at: 42` in `songs.yaml`) |
 | Next song | **No. 41, "Crash" by Bay Faction** (hidden draft, already in `songs.yaml`) |
-| No. 41 still needs | Dan's write-up (rough notes are fine) and a photo plus who took it |
-| No. 41 facts already in | Boston, MA · VERSION III · January · 4:48 · written by James McDermott · links for Bandcamp (band's music page, song isn't on Bandcamp, so no player), Spotify, Apple Music, YouTube |
+| No. 41 still needs | A photo plus who took it (essay and pull quote are done) |
+| No. 41 facts already in | Boston, MA · VERSION III · April (EP: Year of the Dog) · 4:48 · written by James McDermott · links for Bandcamp (band's music page, song isn't on Bandcamp, so no player), Spotify, Apple Music, YouTube |
 | Open loose ends | None. (No. 44 Anna Graves photo checked and approved by Dan on 2026-12-09.) |
 
 ### Released so far
