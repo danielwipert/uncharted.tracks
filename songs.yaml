@@ -302,6 +302,10 @@ songs:
     release_month: "May"
     duration: "3:20"
     songwriters: "Srishti Chhaya"
+    photo: "img/photos/yuni.jpg"
+    photo_alt: "Yuni in a pale blue top and black track pants, posing on the floor in front of wooden doors"
+    photo_credit: "Photo courtesy of Yuni"
+    photo_focus_x: 0.4
     pull_quote: "[pull quote to come]"
     essay: |
       [Dan's write-up to come]
