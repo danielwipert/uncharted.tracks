@@ -11,7 +11,7 @@ Last updated: 2026-12-09
 | Item | Status |
 | --- | --- |
 | Live on the site | No. 50 down to No. 41 (`countdown_at: 41` in `songs.yaml`) |
-| Next song | **No. 40** (Dan names it from his Spotify ranking playlist). Note: Bay Faction has a second song, also from the Year of the Dog EP, higher up the list |
+| Next song | **No. 40, "Bound to" by Yuni** (hidden draft in `songs.yaml`): Melbourne · self-released · May · 3:20 · written by Srishti Chhaya · Spotify link only so far. Still needs Dan's write-up, a photo plus credit, and a check on YouTube (possible video xBVu-5Ac04A) and Apple Music. Note: Bay Faction has a second song from the Year of the Dog EP higher up the list |
 | Open loose ends | None. (No. 44 Anna Graves photo checked and approved by Dan on 2026-12-09.) |
 
 ### Released so far

@@ -293,3 +293,17 @@ songs:
     apple_music_url: "https://music.apple.com/us/song/1867742151"
     youtube_url: "https://www.youtube.com/watch?v=K9g8lLTmaqM"
 
+  - rank: 40
+    slug: bound-to
+    title: "Bound to"
+    artist: "Yuni"
+    home_base: "Melbourne, Australia"
+    record_label: "Self-released"
+    release_month: "May"
+    duration: "3:20"
+    songwriters: "Srishti Chhaya"
+    pull_quote: "[pull quote to come]"
+    essay: |
+      [Dan's write-up to come]
+    spotify_url: "https://open.spotify.com/track/1cyDc3O4wX2cL0sJOZvPAo"
+
