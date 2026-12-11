@@ -20,7 +20,7 @@ site:
   # true = a hidden preview: search engines are asked not to list the site.
   # Change to false on launch day.
   hidden_preview: false
-  countdown_at: 41
+  countdown_at: 40
   url: "https://unchartedtracks.danielwipert.com"   # used for link previews (Facebook, iMessage, etc.)
   year: 2026
   list_size: 50
@@ -306,8 +306,17 @@ songs:
     photo_alt: "Yuni in a pale blue top and black track pants, posing on the floor in front of wooden doors"
     photo_credit: "Photo courtesy of Yuni"
     photo_focus_x: 0.4
-    pull_quote: "[pull quote to come]"
+    ig_photo_y: 0
+    pull_quote: "Gen Z is cooler than us. We aged out of cool, and we can never get it back."
     essay: |
-      [Dan's write-up to come]
+      When I first heard this track from Yuni, a young artist from Melbourne, Australia, I had to look her up immediately. I listen to a lot of new music, and most of what I hear falls into a few buckets: shoegaze posers, art school dropouts, little bro indie, ninth-gen emo. But every once in a while, I hear a new artist who does something impressive right from the first note.
+
+      Now, Yuni is not some left-field experimental artist. She is mining familiar territory for those of us who were young during the turn of the millennium. But the cleverness in how she picks through the detritus of a lost era of pop music is impressive, almost startling. I was recently watching a live Nelly Furtado concert from around 2001, the Whoa, Nelly! days, and I was struck by how foreign that period of music felt, even though it was a casual, everyday experience for those of us who lived it. Yuni lands somewhere between Whoa, Nelly! and Loose.
+
+      "Bound to" feels like a wormhole back to that magical moment before pop became overstuffed and "world music" was an actual genre. In the transition between the 20th and 21st centuries, music became a bazaar, where a mixture of genres filled your ears and eccentricity was a real creative risk. Now, in the post-genre world, niche sounds are a dime a dozen. Most sounds can find an audience today, but music has become an archipelago. Outside the top 1% of earners, there is very little attempt to bridge those islands.
+
+      With Yuni, we hear those bridges between worlds, where Madonna meets N.W.A. The promise we millennials put on Gen Z artists was that their output would be instantly progressive, because they bound so seamlessly across the moats we built between genres. What we failed to see was that this promise was just another boundary, another way to slice and dice the world into controllable pieces. Post-genre is an absurd lie we created to make ourselves feel like we were passing some secret down to the next generation.
+
+      Yuni's music (she has two tracks in my top 50) proves our little conspiracy to paint ourselves as the cool aunts and uncles of a new generation was feeble. Gen Z is cooler than us. We aged out of cool, and we can never get it back. We had our indie sleaze days, but they are gone. It's time to fully pass the torch to people who are younger, more open and more creative than we are right now.
     spotify_url: "https://open.spotify.com/track/1cyDc3O4wX2cL0sJOZvPAo"
 

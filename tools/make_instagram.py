@@ -39,7 +39,7 @@ TEMPLATE = """<!doctype html><html><head>
 *{box-sizing:border-box}
 body{margin:0;width:1080px;height:1350px;overflow:hidden;background:var(--paper);color:var(--ink);font-family:'Space Mono',monospace;position:relative}
 .mono{font-family:'Space Mono',monospace;font-weight:700;letter-spacing:.08em}
-.photo{position:absolute;left:0;right:0;top:0;height:860px;background:#4A3622 url('__PHOTO__') center 28%/cover;
+.photo{position:absolute;left:0;right:0;top:0;height:860px;background:#4A3622 url('__PHOTO__') center __PHOTO_Y__/cover;
  clip-path:polygon(0 0,100% 0,100% 94%,95% 98%,90% 95%,84% 99%,78% 95.5%,72% 98.5%,66% 95%,60% 99%,54% 96%,48% 98.5%,42% 95%,36% 99%,30% 96%,24% 98.5%,18% 95%,12% 98%,6% 95.5%,0 98.5%)}
 .plate{position:absolute;left:50px;top:46px;background:var(--ink);color:var(--paper);font-family:Anton;font-size:38px;letter-spacing:.06em;padding:6px 16px 8px;transform:rotate(-2deg)}
 .issue{position:absolute;right:46px;top:46px;background:var(--spot);border:3px solid var(--ink);font-size:22px;padding:8px 14px;transform:rotate(5deg)}
@@ -91,6 +91,8 @@ def page_for(song, site):
     swaps = {
         "__INK__": ink_hex(song),
         "__PHOTO__": photo,
+        # Optional per-song nudge: ig_photo_y (0 = top of photo, 100 = bottom). Default 28.
+        "__PHOTO_Y__": f"{song.get('ig_photo_y', 28)}%",
         "__YEAR__": str(site["year"]),
         "__RANK__": str(song["rank"]),
         "__TITLE__": html.escape(song["title"]),

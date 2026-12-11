@@ -2,7 +2,7 @@
 
 **Read this first at the start of every session. Update it at the end of every session.**
 
-Last updated: 2026-12-09
+Last updated: 2026-12-11
 
 ---
 
@@ -10,8 +10,8 @@ Last updated: 2026-12-09
 
 | Item | Status |
 | --- | --- |
-| Live on the site | No. 50 down to No. 41 (`countdown_at: 41` in `songs.yaml`) |
-| Next song | **No. 40, "Bound to" by Yuni** (hidden draft in `songs.yaml`): Melbourne · self-released · May · 3:20 · written by Srishti Chhaya · Spotify link only so far. Still needs Dan's write-up, a photo plus credit, and a check on YouTube (possible video xBVu-5Ac04A) and Apple Music. Note: Bay Faction has a second song from the Year of the Dog EP higher up the list |
+| Live on the site | No. 50 down to No. 40 (`countdown_at: 40` in `songs.yaml`) |
+| Next song | **No. 39** (Dan names it from his Spotify ranking playlist). Two artists have a second song higher up: Bay Faction (also from the Year of the Dog EP) and Yuni (likely "Stress me out") |
 | Open loose ends | None. (No. 44 Anna Graves photo checked and approved by Dan on 2026-12-09.) |
 
 ### Released so far
@@ -28,6 +28,7 @@ Last updated: 2026-12-09
 | 43 | Catch Me | Ber |
 | 42 | Fable | For Opal |
 | 41 | Crash | Bay Faction |
+| 40 | Bound to | Yuni |
 
 ---
 
@@ -62,9 +63,9 @@ Last updated: 2026-12-09
 1. **Fact card.** Look the song up in `data/master.csv` (keyed by `spotify_track_id`) and `data/research.csv`. Check the song's Bandcamp page with WebFetch for location, credits and the numeric `bandcamp_track_id` or `bandcamp_album_id`.
 2. **Dan checks the facts** and corrects anything wrong.
 3. **Dan gives rough thoughts.** Claude drafts a 2–4 paragraph essay plus a pull quote. Dan approves or edits.
-4. **Dan uploads a photo** and gives the credit. Save it as `static/img/photos/<artist-slug>.jpg`. Add `photo`, `photo_alt`, `photo_credit` (and `photo_focus_x` if the subject is off-center). `photos.py` applies the faded look automatically.
+4. **Dan uploads a photo** and gives the credit. Save it as `static/img/photos/<artist-slug>.jpg`. Add `photo`, `photo_alt`, `photo_credit` (and `photo_focus_x` if the subject is off-center; `ig_photo_y: 0` if the Instagram image cuts off a face near the top). `photos.py` applies the faded look automatically.
 5. **Release it.** Lower `countdown_at` by one in `songs.yaml`. Run `python3 build.py` to check for errors.
-6. **Instagram image.** `python3 tools/make_instagram.py <rank>` writes `static/instagram/<rank>.png`. Look at it, send it to Dan in chat, and upload it to the Drive folder.
+6. **Instagram image.** `python3 tools/make_instagram.py <rank>` writes `static/instagram/<rank>.png`. Look at it (check the face isn't cropped out), send it to Dan in chat, and upload it to the Drive folder.
 7. **Log it.** Add a row to `docs/decisions.md`, then update section 1 of this file.
 8. **Push.** `git -c push.negotiate=true push origin HEAD:main`, wait about a minute, then `gh run list --repo danielwipert/uncharted.tracks --limit 1` to confirm the build passed. Open the live page to check it.
 
