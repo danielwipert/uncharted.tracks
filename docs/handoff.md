@@ -11,7 +11,7 @@ Last updated: 2026-12-11
 | Item | Status |
 | --- | --- |
 | Live on the site | No. 50 down to No. 40 (`countdown_at: 40` in `songs.yaml`) |
-| Next song | **No. 39, "8 Ball (Losers Gonna Win)" by The Wisconaut** (hidden draft): Syracuse, NY · BRA Sounds · 2:59 · written by Andrew Idarraga and Ryan Lehner · Bandcamp (band page), Spotify, Apple Music. Open: release date (Spotify single is Dec 2025; Dan's playlist shows "County XX"), Dan's write-up, photo plus credit, YouTube. Later: second songs from Bay Faction (Year of the Dog EP) and Yuni (likely "Stress me out") |
+| Next song | **No. 39, "8 Ball (Losers Gonna Win)" by The Wisconaut** (hidden draft): Syracuse, NY · BRA Sounds · 2:59 · written by Andrew Idarraga and Ryan Lehner · Bandcamp (band page), Spotify, Apple Music. Released April 2026 on the album County XX. Open: Dan's write-up, photo plus credit, YouTube. Later: second songs from Bay Faction (Year of the Dog EP) and Yuni (likely "Stress me out") |
 | Open loose ends | None. (No. 44 Anna Graves photo checked and approved by Dan on 2026-12-09.) |
 
 ### Released so far
