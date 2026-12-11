@@ -307,6 +307,8 @@ songs:
     photo_credit: "Photo courtesy of Yuni"
     photo_focus_x: 0.4
     ig_photo_y: 0
+    cover_photo_y: 0
+    photo_focus_y: 0
     pull_quote: "Gen Z is cooler than us. We aged out of cool, and we can never get it back."
     essay: |
       When I first heard this track from Yuni, a young artist from Melbourne, Australia, I had to look her up immediately. I listen to a lot of new music, and most of what I hear falls into a few buckets: shoegaze posers, art school dropouts, little bro indie, ninth-gen emo. But every once in a while, I hear a new artist who does something impressive right from the first note.

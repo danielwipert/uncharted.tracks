@@ -63,7 +63,7 @@ Last updated: 2026-12-11
 1. **Fact card.** Look the song up in `data/master.csv` (keyed by `spotify_track_id`) and `data/research.csv`. Check the song's Bandcamp page with WebFetch for location, credits and the numeric `bandcamp_track_id` or `bandcamp_album_id`.
 2. **Dan checks the facts** and corrects anything wrong.
 3. **Dan gives rough thoughts.** Claude drafts a 2–4 paragraph essay plus a pull quote. Dan approves or edits.
-4. **Dan uploads a photo** and gives the credit. Save it as `static/img/photos/<artist-slug>.jpg`. Add `photo`, `photo_alt`, `photo_credit` (and `photo_focus_x` if the subject is off-center; `ig_photo_y: 0` if the Instagram image cuts off a face near the top). `photos.py` applies the faded look automatically.
+4. **Dan uploads a photo** and gives the credit. Save it as `static/img/photos/<artist-slug>.jpg`. Add `photo`, `photo_alt`, `photo_credit` (and `photo_focus_x` if the subject is off-center; `ig_photo_y: 0` if the Instagram image cuts off a face near the top; `cover_photo_y: 0` if the song page cover cuts off a head on desktop). `photos.py` applies the faded look automatically.
 5. **Release it.** Lower `countdown_at` by one in `songs.yaml`. Run `python3 build.py` to check for errors.
 6. **Instagram image.** `python3 tools/make_instagram.py <rank>` writes `static/instagram/<rank>.png`. Look at it (check the face isn't cropped out), send it to Dan in chat, and upload it to the Drive folder.
 7. **Log it.** Add a row to `docs/decisions.md`, then update section 1 of this file.

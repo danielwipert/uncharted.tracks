@@ -28,7 +28,7 @@
     <div class="cover">
       <div class="cover-photo torn">
         {% if song.cover_img %}
-        <img src="{{ root }}{{ song.cover_img }}" alt="{{ song.photo_alt }}" width="900" height="1350">
+        <img src="{{ root }}{{ song.cover_img }}" alt="{{ song.photo_alt }}" width="900" height="1350"{% if song.cover_photo_y is defined %} style="object-position: 50% {{ song.cover_photo_y }}%"{% endif %}>
         {% else %}
         <div class="placeholder-dots" aria-hidden="true"></div>
         {% endif %}
