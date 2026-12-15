@@ -11,7 +11,7 @@ Last updated: 2026-12-15
 | Item | Status |
 | --- | --- |
 | Live on the site | No. 50 down to No. 36 (`countdown_at: 36` in `songs.yaml`) |
-| Next song | **No. 35, "Born Again" by Star Moles** (hidden draft): Philadelphia, PA · Dead Oceans · October 2026 · 3:38 · written by Emily Moales · Bandcamp (bonus track on Highway to Hell; link only, no player), Spotify, Apple Music, YouTube · not under the radar (383K). Essay must mention: "Born Again" is her first single on Dead Oceans (signed Oct 7, 2026; also the bonus track on Dead Oceans' vinyl reissue of Highway to Hell, first out Feb 2026 on Historic New Jersey). Open: Dan's write-up, photo plus credit, whether to add "via New Hampshire". Later: second songs from Bay Faction (Year of the Dog EP) and Yuni (likely "Stress me out"). Recheck listener counts near 50K before giving the badge. Fact-check any bio text Dan pastes before using it |
+| Next song | **No. 35, "Born Again" by Star Moles** (hidden draft): Philadelphia, PA via New Hampshire · Dead Oceans · October 2026 · 3:38 · written by Emily Moales · Bandcamp (bonus track on Highway to Hell; link only, no player), Spotify, Apple Music, YouTube · not under the radar (383K). Essay must mention: "Born Again" is her first single on Dead Oceans (signed Oct 7, 2026; also the bonus track on Dead Oceans' vinyl reissue of Highway to Hell, first out Feb 2026 on Historic New Jersey). Open: Dan's write-up, photo plus credit. Later: second songs from Bay Faction (Year of the Dog EP) and Yuni (likely "Stress me out"). Recheck listener counts near 50K before giving the badge. Fact-check any bio text Dan pastes before using it |
 | Open loose ends | None. (No. 44 Anna Graves photo checked and approved by Dan on 2026-12-09.) |
 
 ### Released so far
@@ -54,6 +54,7 @@ Last updated: 2026-12-15
 - **Real artist photos only.** No single/album cover art as the main photo unless nothing else exists.
 - **Claude can't download photos of real people.** Dan uploads the photo and says who took it.
 - **"Home base", not "hometown".** Where the artist lives now. Use "Home base unknown" if we can't find it.
+- **Always add where they moved from** ("via …") when an artist lives in a city people move to, like Brooklyn or Philadelphia. Dan: where they came from matters (`home_via` in `songs.yaml`).
 - **Essays stay very close to Dan's own words.** Keep his profanity. Add band background only when he asks.
 - **Bandcamp link on every song** where possible (artists earn more there).
 - **"Under the radar" badge** for artists under 50K Spotify monthly listeners (`UNDER_RADAR_LIMIT` in `build.py`). The number itself is never shown.
