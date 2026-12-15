@@ -20,7 +20,7 @@ site:
   # true = a hidden preview: search engines are asked not to list the site.
   # Change to false on launch day.
   hidden_preview: false
-  countdown_at: 40
+  countdown_at: 39
   url: "https://unchartedtracks.danielwipert.com"   # used for link previews (Facebook, iMessage, etc.)
   year: 2026
   list_size: 50
@@ -328,7 +328,7 @@ songs:
     slug: 8-ball
     title: "8 Ball (Losers Gonna Win)"
     artist: "The Wisconaut"
-    home_base: "Syracuse, NY"
+    home_base: "unknown"
     record_label: "BRA Sounds"
     # Released as a single Dec 2025; the album County XX came out April 20, 2026 (date from Dan).
     release_month: "April"
@@ -337,9 +337,15 @@ songs:
     photo: "img/photos/the-wisconaut.jpg"
     photo_alt: "A shirtless man in a tan cap sits behind a laptop and a houseplant in front of a white door"
     photo_credit: "Photo courtesy of The Wisconaut"
-    pull_quote: "[pull quote to come]"
+    pull_quote: "It has the intensity of punk with the production aesthetic of Steve Albini."
     essay: |
-      [Dan's write-up to come]
+      I came across this band during a short-lived attempt to start a podcast with my good friend Chris Polley. The idea was to dig up unheralded music, new and old, and talk about it at length. Like most podcasts out there, it was a personal passion we wanted to share. We organized each episode around a place, and our first one was about our home state, Wisconsin.
+
+      I spent hours scouring Spotify, YouTube and old blog posts for Wisconsin artists no one had heard of. It wasn't easy, especially the further back in time I went. But I found this track almost immediately, at the very start of that long search. I think it had a few thousand plays back then. Now it has 169,000. Another notch in my imaginary belt for finding music before everyone else. It means nothing to you, but it means a lot to me.
+
+      The Wisconaut is the project of Andrew Idarraga, a Wisconsin native who started it in 2016 as a freshman at Syracuse University. The name is a tribute to home, and so is everything around it: "8 Ball" appears on County XX, released this April on BRA Sounds, short for Bong Recreation Area, a state park in southeastern Wisconsin.
+
+      As for the music itself, it sounds and feels raw, less in the production than in the energy. It has the intensity of punk with the production aesthetic of Steve Albini, the late engineer behind records like Nirvana's In Utero and the Pixies' Surfer Rosa. That, of course, is an iconic pairing.
     bandcamp_url: "https://thewisconaut.bandcamp.com/"
     spotify_url: "https://open.spotify.com/track/42SVws49jAtVUeKywQUbOC"
     apple_music_url: "https://music.apple.com/us/album/8-ball-losers-gonna-win/1888111310?i=1888111311"
