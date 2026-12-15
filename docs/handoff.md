@@ -11,7 +11,7 @@ Last updated: 2026-12-15
 | Item | Status |
 | --- | --- |
 | Live on the site | No. 50 down to No. 36 (`countdown_at: 36` in `songs.yaml`) |
-| Next song | **No. 35, "Born Again" by Star Moles** (hidden draft): Philadelphia, PA · Dead Oceans · October 2026 · 3:38 · written by Emily Moales · Bandcamp (bonus track on Highway to Hell; link only, no player), Spotify, Apple Music, YouTube · not under the radar (383K). Open: Dan's write-up, photo plus credit. Later: second songs from Bay Faction (Year of the Dog EP) and Yuni (likely "Stress me out"). Recheck listener counts near 50K before giving the badge. Fact-check any bio text Dan pastes before using it |
+| Next song | **No. 35, "Born Again" by Star Moles** (hidden draft): Philadelphia, PA · Dead Oceans · October 2026 · 3:38 · written by Emily Moales · Bandcamp (bonus track on Highway to Hell; link only, no player), Spotify, Apple Music, YouTube · not under the radar (383K). Essay must mention: "Born Again" is her first single on Dead Oceans (signed Oct 7, 2026; also the bonus track on Dead Oceans' vinyl reissue of Highway to Hell, first out Feb 2026 on Historic New Jersey). Open: Dan's write-up, photo plus credit, whether to add "via New Hampshire". Later: second songs from Bay Faction (Year of the Dog EP) and Yuni (likely "Stress me out"). Recheck listener counts near 50K before giving the badge. Fact-check any bio text Dan pastes before using it |
 | Open loose ends | None. (No. 44 Anna Graves photo checked and approved by Dan on 2026-12-09.) |
 
 ### Released so far
