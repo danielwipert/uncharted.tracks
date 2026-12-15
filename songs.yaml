@@ -351,3 +351,20 @@ songs:
     apple_music_url: "https://music.apple.com/us/album/8-ball-losers-gonna-win/1888111310?i=1888111311"
     youtube_url: "https://www.youtube.com/watch?v=d2xLL30muLo"
 
+  - rank: 38
+    slug: every-moon
+    title: "Every Moon"
+    artist: "Ricochet Star"
+    home_base: "Atlanta, GA"
+    record_label: "Self-released"
+    # Single came out Dec 2, 2025; using the "Every Moon" release dated Jan 2026 on Bandcamp (Dan chose A).
+    release_month: "January"
+    duration: "4:38"
+    pull_quote: "[pull quote to come]"
+    essay: |
+      [Dan's write-up to come]
+    bandcamp_url: "https://ricochetstar.bandcamp.com/track/every-moon"
+    bandcamp_track_id: "2097833471"
+    spotify_url: "https://open.spotify.com/track/60SybYrNDTNMuu7ihkhgfh"
+    apple_music_url: "https://music.apple.com/us/song/1853872754"
+

@@ -11,7 +11,7 @@ Last updated: 2026-12-15
 | Item | Status |
 | --- | --- |
 | Live on the site | No. 50 down to No. 39 (`countdown_at: 39` in `songs.yaml`) |
-| Next song | **No. 38** (Dan names it from his Spotify ranking playlist). Later: second songs from Bay Faction (Year of the Dog EP) and Yuni (likely "Stress me out") |
+| Next song | **No. 38, "Every Moon" by Ricochet Star** (hidden draft): Atlanta, GA · self-released · January 2026 (single was Dec 2025) · 4:38 · Bandcamp player, Spotify, Apple Music. Open: writers (check Spotify credits), YouTube, Dan's write-up, photo plus credit. Later: second songs from Bay Faction (Year of the Dog EP) and Yuni (likely "Stress me out") |
 | Open loose ends | None. (No. 44 Anna Graves photo checked and approved by Dan on 2026-12-09.) |
 
 ### Released so far
