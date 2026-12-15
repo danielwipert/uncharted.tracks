@@ -10,8 +10,8 @@ Last updated: 2026-12-15
 
 | Item | Status |
 | --- | --- |
-| Live on the site | No. 50 down to No. 39 (`countdown_at: 39` in `songs.yaml`) |
-| Next song | **No. 38, "Every Moon" by Ricochet Star** (hidden draft): Atlanta, GA · self-released · January 2026 (single was Dec 2025) · 4:38 · written by Nick Beaty, Lucas Daniel Jones and Nathaniel Blake Gamel · Bandcamp player, Spotify, Apple Music, YouTube. Essay and pull quote in. Open: photo plus credit. Later: second songs from Bay Faction (Year of the Dog EP) and Yuni (likely "Stress me out") |
+| Live on the site | No. 50 down to No. 38 (`countdown_at: 38` in `songs.yaml`) |
+| Next song | **No. 37** (Dan names it from his Spotify ranking playlist). Later: second songs from Bay Faction (Year of the Dog EP) and Yuni (likely "Stress me out"). Listener counts in data/master.csv date from late Nov; recheck any artist near 50K before giving the Under the radar badge |
 | Open loose ends | None. (No. 44 Anna Graves photo checked and approved by Dan on 2026-12-09.) |
 
 ### Released so far
@@ -30,6 +30,7 @@ Last updated: 2026-12-15
 | 41 | Crash | Bay Faction |
 | 40 | Bound to | Yuni |
 | 39 | 8 Ball (Losers Gonna Win) | The Wisconaut |
+| 38 | Every Moon | Ricochet Star |
 
 ---
 

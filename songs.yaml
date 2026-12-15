@@ -20,7 +20,7 @@ site:
   # true = a hidden preview: search engines are asked not to list the site.
   # Change to false on launch day.
   hidden_preview: false
-  countdown_at: 39
+  countdown_at: 38
   url: "https://unchartedtracks.danielwipert.com"   # used for link previews (Facebook, iMessage, etc.)
   year: 2026
   list_size: 50
@@ -67,7 +67,7 @@ songs:
     duration: "2:38"
     songwriters: "min.a and Gloria Kaiyi"
     photo: "img/photos/min-a.jpg"
-    photo_focus_y: 0.3
+    photo_focus_y: 0.5
     photo_alt: "min.a in blue light, hair swinging, with the words good fight in tiny lights across her face"
     photo_credit: "Photo: Myu Inoue"
     pull_quote: "It uses space, and that gives it an oscillating vibe that's really entrancing."
@@ -91,7 +91,7 @@ songs:
     duration: "3:57"
     songwriters: "Holly Munro"
     photo: "img/photos/holly-munro.jpg"
-    photo_focus_y: 0.3
+    photo_focus_y: 0.5
     photo_alt: "Holly Munro in a hooded swirl-print jacket, arms crossed, in front of a white lattice window"
     photo_credit: "Photo: Niamh Barry"
     pull_quote: "The thing that first grabs you keeps growing the more you listen."
@@ -117,7 +117,7 @@ songs:
     duration: "3:09"
     songwriters: "Sorcha Richardson"
     photo: "img/photos/sorcha-richardson.jpg"
-    photo_focus_y: 0.3
+    photo_focus_y: 0.5
     photo_alt: "Sorcha Richardson in a denim jacket among dune grass, with the sea behind her"
     photo_credit: "Photo: Rich Gilligan"
     pull_quote: "Folk is easy to imitate but very, very hard to pull off."
@@ -222,7 +222,7 @@ songs:
     duration: "2:49"
     songwriters: "Berit Dybing and Austin Ward"
     photo: "img/photos/ber.jpg"
-    photo_focus_y: 0.3
+    photo_focus_y: 0.5
     photo_focus_x: 0.72
     photo_alt: "Ber lounging sideways in a red velvet armchair, sneakers up, smiling at the camera"
     photo_credit: "Photo: Elizabeth Flores"
@@ -247,7 +247,7 @@ songs:
     duration: "4:20"
     songwriters: "Sohvi Nwanokwale, Preston Kra, Max Hollenbeck and Jack Manning"
     photo: "img/photos/for-opal.jpg"
-    photo_focus_y: 0.3
+    photo_focus_y: 0.5
     photo_alt: "For Opal, three bandmates standing on a New York street corner in front of a fire-escape building and a sticker-covered box"
     photo_credit: "Photo: Tori McGraw"
     pull_quote: "That power is so undeniable that I can't not listen to it."
@@ -361,6 +361,10 @@ songs:
     release_month: "January"
     duration: "4:38"
     songwriters: "Nick Beaty, Lucas Daniel Jones and Nathaniel Blake Gamel"
+    photo: "img/photos/ricochet-star.jpg"
+    photo_alt: "Black-and-white photo of the four members of Ricochet Star outside a bar with a corrugated metal wall and beer signs"
+    photo_credit: "Photo: Elena de Soto"
+    photo_focus_y: 0.5
     pull_quote: "Shoegaze now has generations. That's not a bad thing."
     essay: |
       Shoegaze has had one of the odder journeys of any subgenre. It was undeniably cool when it popped up in England's Thames Valley in the early 1990s, with bands like Ride, Slowdive and Chapterhouse. Then grunge and Britpop wiped it off the map. Shoegaze stayed very niche for decades, until the 2010s brought a fun, enjoyable renaissance. That renaissance has now passed. I'm not sure when the genre will hit bottom, but the peak of the wave seemed to arrive in the haze of COVID.
