@@ -378,3 +378,19 @@ songs:
     apple_music_url: "https://music.apple.com/us/song/1853872754"
     youtube_url: "https://www.youtube.com/watch?v=BNvb0EuDMuQ"
 
+  - rank: 37
+    slug: suddenly
+    title: "Suddenly"
+    artist: "Susannah Joffe"
+    home_base: "Brooklyn, NY"
+    record_label: "broke."
+    release_month: "September"
+    duration: "3:11"
+    songwriters: "Susannah Joffe"
+    pull_quote: "[pull quote to come]"
+    essay: |
+      [Dan's write-up to come]
+    spotify_url: "https://open.spotify.com/track/1Gx0Di2GFYeSXbEl2ZEwjQ"
+    apple_music_url: "https://music.apple.com/us/song/6800471096"
+    youtube_url: "https://www.youtube.com/watch?v=GwLAeI_qPyU"
+

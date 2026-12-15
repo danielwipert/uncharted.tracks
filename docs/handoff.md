@@ -11,7 +11,7 @@ Last updated: 2026-12-15
 | Item | Status |
 | --- | --- |
 | Live on the site | No. 50 down to No. 38 (`countdown_at: 38` in `songs.yaml`) |
-| Next song | **No. 37** (Dan names it from his Spotify ranking playlist). Later: second songs from Bay Faction (Year of the Dog EP) and Yuni (likely "Stress me out"). Listener counts in data/master.csv date from late Nov; recheck any artist near 50K before giving the Under the radar badge |
+| Next song | **No. 37, "Suddenly" by Susannah Joffe** (hidden draft): Brooklyn, NY (grew up in Austin; ask Dan about "via Austin") · broke. · September 2026 · 3:11 · written by Susannah Joffe · Spotify, Apple Music, YouTube (Bandcamp page is empty) · not under the radar (2.1M). Open: Dan's write-up, photo plus credit. Later: second songs from Bay Faction (Year of the Dog EP) and Yuni (likely "Stress me out"). Recheck listener counts near 50K before giving the badge |
 | Open loose ends | None. (No. 44 Anna Graves photo checked and approved by Dan on 2026-12-09.) |
 
 ### Released so far
