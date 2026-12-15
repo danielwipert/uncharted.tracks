@@ -403,3 +403,19 @@ songs:
     apple_music_url: "https://music.apple.com/us/song/6800471096"
     youtube_url: "https://www.youtube.com/watch?v=GwLAeI_qPyU"
 
+  - rank: 36
+    slug: something-real
+    title: "Something Real"
+    artist: "The Guest List"
+    home_base: "Manchester, England"
+    record_label: "Artist Theory"
+    release_month: "February"
+    duration: "3:01"
+    songwriters: "Cai Alty"
+    pull_quote: "[pull quote to come]"
+    essay: |
+      [Dan's write-up to come]
+    spotify_url: "https://open.spotify.com/track/71QmUolauV7tmumeiedCn9"
+    apple_music_url: "https://music.apple.com/us/song/1869387726"
+    youtube_url: "https://www.youtube.com/watch?v=VB3yLoSLJMM"
+
