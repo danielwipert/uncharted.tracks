@@ -429,3 +429,20 @@ songs:
     apple_music_url: "https://music.apple.com/us/song/1869387726"
     youtube_url: "https://www.youtube.com/watch?v=VB3yLoSLJMM"
 
+  - rank: 35
+    slug: born-again
+    title: "Born Again"
+    artist: "Star Moles"
+    home_base: "Philadelphia, PA"
+    record_label: "Dead Oceans"
+    release_month: "October"
+    duration: "3:38"
+    songwriters: "Emily Moales"
+    pull_quote: "[pull quote to come]"
+    essay: |
+      [Dan's write-up to come]
+    bandcamp_url: "https://starmoles.bandcamp.com/track/born-again-bonus-track"
+    spotify_url: "https://open.spotify.com/track/4l1qY5SuMnNExzQCVtS6OS"
+    apple_music_url: "https://music.apple.com/us/song/6812869036"
+    youtube_url: "https://www.youtube.com/watch?v=0E8_CvN1BgE"
+
