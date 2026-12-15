@@ -10,8 +10,8 @@ Last updated: 2026-12-15
 
 | Item | Status |
 | --- | --- |
-| Live on the site | No. 50 down to No. 37 (`countdown_at: 37` in `songs.yaml`) |
-| Next song | **No. 36, "Something Real" by The Guest List** (hidden draft): Manchester, England · Artist Theory · February 2026 · 3:01 · written by Cai Alty (also featured on No. 50) · Spotify, Apple Music, YouTube, no Bandcamp · not under the radar (158.7K). Essay and pull quote in. Open: photo plus credit. Later: second songs from Bay Faction (Year of the Dog EP) and Yuni (likely "Stress me out"). Recheck listener counts near 50K before giving the badge. Fact-check any bio text Dan pastes before using it |
+| Live on the site | No. 50 down to No. 36 (`countdown_at: 36` in `songs.yaml`) |
+| Next song | **No. 35** (Dan names it from his Spotify ranking playlist). Later: second songs from Bay Faction (Year of the Dog EP) and Yuni (likely "Stress me out"). Recheck listener counts near 50K before giving the badge. Fact-check any bio text Dan pastes before using it |
 | Open loose ends | None. (No. 44 Anna Graves photo checked and approved by Dan on 2026-12-09.) |
 
 ### Released so far
@@ -32,6 +32,7 @@ Last updated: 2026-12-15
 | 39 | 8 Ball (Losers Gonna Win) | The Wisconaut |
 | 38 | Every Moon | Ricochet Star |
 | 37 | Suddenly | Susannah Joffe |
+| 36 | Something Real | The Guest List |
 
 ---
 

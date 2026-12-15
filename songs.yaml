@@ -20,7 +20,7 @@ site:
   # true = a hidden preview: search engines are asked not to list the site.
   # Change to false on launch day.
   hidden_preview: false
-  countdown_at: 37
+  countdown_at: 36
   url: "https://unchartedtracks.danielwipert.com"   # used for link previews (Facebook, iMessage, etc.)
   year: 2026
   list_size: 50
@@ -412,6 +412,10 @@ songs:
     release_month: "February"
     duration: "3:01"
     songwriters: "Cai Alty"
+    photo: "img/photos/the-guest-list.jpg"
+    photo_alt: "The Guest List in a forced-perspective room with a checkerboard floor: one member leans in huge at the front while the other four sit tiny in the far corner"
+    photo_credit: "Photo: Ewan Ogden"
+    photo_focus_x: 0.58
     pull_quote: "There is no way in hell a band like this would exist anywhere other than the United Kingdom."
     essay: |
       It's interesting to hear British music now, especially what gets labeled British indie, which is very different from what we call indie in America. In the UK, indie is a genre. It can be a band playing to 10 people in a pub or a band playing to 5,000 in a concert hall. It's more about the sound than about any production aesthetic or business arrangement with a label. The Guest List sit right in the bullseye of that genre. Fittingly, frontman Cai Alty also turns up at No. 50, featured on Ellur's "False Start."
