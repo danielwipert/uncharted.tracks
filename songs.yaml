@@ -20,7 +20,7 @@ site:
   # true = a hidden preview: search engines are asked not to list the site.
   # Change to false on launch day.
   hidden_preview: false
-  countdown_at: 38
+  countdown_at: 37
   url: "https://unchartedtracks.danielwipert.com"   # used for link previews (Facebook, iMessage, etc.)
   year: 2026
   list_size: 50
@@ -388,6 +388,10 @@ songs:
     release_month: "September"
     duration: "3:11"
     songwriters: "Susannah Joffe"
+    photo: "img/photos/susannah-joffe.jpg"
+    photo_alt: "Susannah Joffe with big curled hair and blue eyeshadow, arms crossed over the back of a fur-covered chair in a room full of antiques"
+    photo_credit: "Photo: Summer Schantz"
+    photo_focus_y: 0.42
     pull_quote: "Emotional authenticity, openness and bravery are among the main elements of a great song."
     essay: |
       I did not want to include Susannah Joffe in my top 50. I'm pretty sure she has made my last couple of year-end lists, and I'm drawn to newer artists without a lot of hype. Since I first came across Joffe, her stature has grown tremendously. I first posted about her in February 2024, when most of her tracks probably had fewer than 20,000 streams. It was obvious to me that a lot of people would love her music. She just wasn't getting any traction.
