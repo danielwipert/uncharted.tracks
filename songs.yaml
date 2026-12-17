@@ -460,13 +460,14 @@ songs:
     youtube_url: "https://www.youtube.com/watch?v=0E8_CvN1BgE"
 
   - rank: 34
-    # Ditto came out Dec 8, 2025. The site prints "December 2026" unless the year is handled. Waiting on Dan's call.
+    # Ditto came out Dec 8, 2025. Dan chose to keep it and show the real year.
     slug: open-dreaming
     title: "Open Dreaming"
     artist: "Brotherkenzie"
     home_base: "Minnesota"
     record_label: "Town Fox Music"
     release_month: "December"
+    release_year: 2025    # only needed when it is not the list's year
     duration: "4:07"
     songwriters: "Nathan Stocker"
     pull_quote: "[pull quote to come]"
