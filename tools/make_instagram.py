@@ -70,7 +70,11 @@ const t=document.getElementById('title'), q=document.getElementById('quote'), in
 const edge=Math.ceil(document.querySelector('.rank').getBoundingClientRect().right)+22;
 info.style.left=edge+'px'; q.style.left=edge+'px';
 let ts=104; while((t.scrollWidth>t.clientWidth+1 || t.offsetHeight>220) && ts>48){ts-=4;t.style.fontSize=ts+'px';}
-let qs=32; while(q.getBoundingClientRect().top < info.getBoundingClientRect().bottom+24 && qs>20){qs-=2;q.style.fontSize=qs+'px';}
+const clash=()=>q.getBoundingClientRect().top < info.getBoundingClientRect().bottom+24;
+let qs=32; while(clash() && qs>26){qs-=2;q.style.fontSize=qs+'px';}
+// Still too tight (for example a two-line title plus the badge): shrink the title, then the quote a little more.
+while(clash() && ts>64){ts-=4;t.style.fontSize=ts+'px';}
+while(clash() && qs>20){qs-=2;q.style.fontSize=qs+'px';}
 }
 </script>
 </body></html>"""
