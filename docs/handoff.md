@@ -11,7 +11,7 @@ Last updated: 2026-12-17
 | Item | Status |
 | --- | --- |
 | Live on the site | No. 50 down to No. 35 (`countdown_at: 35` in `songs.yaml`) |
-| Next song | **No. 34**: Dan names the song. Then Claude makes the fact card and drafts the background (section 4). Later: second songs from Bay Faction (Year of the Dog EP) and Yuni (likely "Stress me out"). Recheck listener counts near 50K before giving the badge. Fact-check any bio text Dan pastes before using it |
+| Next song | **No. 34, "Open Dreaming" by Brotherkenzie** (hidden draft): Minnesota · Town Fox Music · 4:07 · written by Nathan Stocker · gets the Under the radar badge (20K). Background drafted 2026-12-17. Open: the album (Ditto) came out Dec 8, 2025 but the site prints every release as 2026, so Dan must decide how to handle the year; Dan's thoughts; pull quote; photo plus credit. Left out: the story behind the name (only source is a Last.fm fan bio). Later: second songs from Bay Faction (Year of the Dog EP) and Yuni (likely "Stress me out"). Recheck listener counts near 50K before giving the badge. Fact-check any bio text Dan pastes before using it |
 | Open loose ends | None. (No. 44 Anna Graves photo checked and approved by Dan on 2026-12-09.) |
 
 ### Released so far

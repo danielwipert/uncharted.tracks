@@ -459,3 +459,27 @@ songs:
     apple_music_url: "https://music.apple.com/us/song/6812869036"
     youtube_url: "https://www.youtube.com/watch?v=0E8_CvN1BgE"
 
+  - rank: 34
+    # Ditto came out Dec 8, 2025. The site prints "December 2026" unless the year is handled. Waiting on Dan's call.
+    slug: open-dreaming
+    title: "Open Dreaming"
+    artist: "Brotherkenzie"
+    home_base: "Minnesota"
+    record_label: "Town Fox Music"
+    release_month: "December"
+    duration: "4:07"
+    songwriters: "Nathan Stocker"
+    pull_quote: "[pull quote to come]"
+    essay: |
+      Brotherkenzie is the solo project of Nathan Stocker, the lead guitarist of Hippo Campus, an indie rock band from Saint Paul, Minnesota. He has been releasing music under the name since his first EP, Carver, in 2016. He treats the two very differently. Hippo Campus albums get the full promotional campaign. Brotherkenzie is where he can do whatever he wants, whenever he wants.
+
+      "Open Dreaming" is from Ditto, an album he released in December 2025. Stocker told the San Francisco radio station BFF.fm that these were the first songs he wrote after he stopped drinking. Then he started to feel detached from them, and the album sat on a shelf for about a year before anyone heard it.
+
+      He has barely stopped since. In March he released Ribbit, a mostly improvised record made in about four days in North Carolina. In June he followed it with North Star, an album he wrote mostly in one fast burst. Its imagery comes from life in the Minnesota woods, where he moved in 2025.
+
+      [Dan's thoughts on the song to come]
+    bandcamp_url: "https://brotherkenzie.bandcamp.com/track/open-dreaming-2"
+    bandcamp_album_id: "730818408"
+    spotify_url: "https://open.spotify.com/track/4beoQDAMGm8ZKuE7BB5Mt3"
+    apple_music_url: "https://music.apple.com/us/song/1857559590"
+    youtube_url: "https://www.youtube.com/watch?v=Tn6k4IBNQM4"
