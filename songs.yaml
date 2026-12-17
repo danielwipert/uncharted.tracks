@@ -20,7 +20,7 @@ site:
   # true = a hidden preview: search engines are asked not to list the site.
   # Change to false on launch day.
   hidden_preview: false
-  countdown_at: 36
+  countdown_at: 35
   url: "https://unchartedtracks.danielwipert.com"   # used for link previews (Facebook, iMessage, etc.)
   year: 2026
   list_size: 50
@@ -439,6 +439,10 @@ songs:
     release_month: "October"
     duration: "3:38"
     songwriters: "Emily Moales"
+    photo: "img/photos/star-moles.jpg"
+    photo_alt: "Emily Moales of Star Moles on a blue sports court, one arm behind her head, in a faded Santa Cruz T-shirt"
+    photo_credit: "Photo: Louise Sullivan"
+    photo_focus_x: 0.54
     pull_quote: "There's grit and looseness at the same time, an intoxicating combo."
     essay: |
       Star Moles is Emily Moales, a New Hampshire native who started recording in her teenage bedroom in 2017. That same year she met Kevin Basko online. He had toured with Foxygen and makes his own records as Rubber Band Gun. She moved to Philadelphia in 2020, just days before the world shut down. Now the two share a house in South Philly, and the basement is their studio, which is called, naturally, Historic New Jersey.

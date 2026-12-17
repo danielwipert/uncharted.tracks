@@ -10,8 +10,8 @@ Last updated: 2026-12-17
 
 | Item | Status |
 | --- | --- |
-| Live on the site | No. 50 down to No. 36 (`countdown_at: 36` in `songs.yaml`) |
-| Next song | **No. 35, "Born Again" by Star Moles** (hidden draft): Philadelphia, PA via New Hampshire · Dead Oceans · October 2026 · 3:38 · written by Emily Moales · Bandcamp (bonus track on Highway to Hell; link only, no player), Spotify, Apple Music, YouTube · not under the radar (383K). Background paragraphs drafted 2026-12-17, including that it's her first single on Dead Oceans (signed Oct 7, 2026). It's a digital bonus track on Highway to Hell; Bandcamp says the vinyl and CD keep the original track list. Dan's thoughts added 2026-12-17. Pull quote picked. Open: photo plus credit, then release. Later: second songs from Bay Faction (Year of the Dog EP) and Yuni (likely "Stress me out"). Recheck listener counts near 50K before giving the badge. Fact-check any bio text Dan pastes before using it |
+| Live on the site | No. 50 down to No. 35 (`countdown_at: 35` in `songs.yaml`) |
+| Next song | **No. 34**: Dan names the song. Then Claude makes the fact card and drafts the background (section 4). Later: second songs from Bay Faction (Year of the Dog EP) and Yuni (likely "Stress me out"). Recheck listener counts near 50K before giving the badge. Fact-check any bio text Dan pastes before using it |
 | Open loose ends | None. (No. 44 Anna Graves photo checked and approved by Dan on 2026-12-09.) |
 
 ### Released so far
@@ -33,6 +33,7 @@ Last updated: 2026-12-17
 | 38 | Every Moon | Ricochet Star |
 | 37 | Suddenly | Susannah Joffe |
 | 36 | Something Real | The Guest List |
+| 35 | Born Again | Star Moles |
 
 ---
 
