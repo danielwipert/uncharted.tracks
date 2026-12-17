@@ -2,7 +2,7 @@
 
 **Read this first at the start of every session. Update it at the end of every session.**
 
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 ---
 
@@ -11,7 +11,7 @@ Last updated: 2026-12-15
 | Item | Status |
 | --- | --- |
 | Live on the site | No. 50 down to No. 36 (`countdown_at: 36` in `songs.yaml`) |
-| Next song | **No. 35, "Born Again" by Star Moles** (hidden draft): Philadelphia, PA via New Hampshire · Dead Oceans · October 2026 · 3:38 · written by Emily Moales · Bandcamp (bonus track on Highway to Hell; link only, no player), Spotify, Apple Music, YouTube · not under the radar (383K). Essay must mention: "Born Again" is her first single on Dead Oceans (signed Oct 7, 2026; also the bonus track on Dead Oceans' vinyl reissue of Highway to Hell, first out Feb 2026 on Historic New Jersey). Open: Dan's write-up, photo plus credit. Later: second songs from Bay Faction (Year of the Dog EP) and Yuni (likely "Stress me out"). Recheck listener counts near 50K before giving the badge. Fact-check any bio text Dan pastes before using it |
+| Next song | **No. 35, "Born Again" by Star Moles** (hidden draft): Philadelphia, PA via New Hampshire · Dead Oceans · October 2026 · 3:38 · written by Emily Moales · Bandcamp (bonus track on Highway to Hell; link only, no player), Spotify, Apple Music, YouTube · not under the radar (383K). Background paragraphs drafted 2026-12-17, including that it's her first single on Dead Oceans (signed Oct 7, 2026). It's a digital bonus track on Highway to Hell; Bandcamp says the vinyl and CD keep the original track list. Open: Dan's thoughts on the song, pull quote, photo plus credit. Later: second songs from Bay Faction (Year of the Dog EP) and Yuni (likely "Stress me out"). Recheck listener counts near 50K before giving the badge. Fact-check any bio text Dan pastes before using it |
 | Open loose ends | None. (No. 44 Anna Graves photo checked and approved by Dan on 2026-12-09.) |
 
 ### Released so far
@@ -55,7 +55,8 @@ Last updated: 2026-12-15
 - **Claude can't download photos of real people.** Dan uploads the photo and says who took it.
 - **"Home base", not "hometown".** Where the artist lives now. Use "Home base unknown" if we can't find it.
 - **Always add where they moved from** ("via …") when an artist lives in a city people move to, like Brooklyn or Philadelphia. Dan: where they came from matters (`home_via` in `songs.yaml`).
-- **Essays stay very close to Dan's own words.** Keep his profanity. Add band background only when he asks.
+- **Claude drafts first, Dan adds his thoughts** (since 2026-12-17). Claude writes the facts and the artist's recent history (2–3 short paragraphs, every fact sourced). Dan then adds what he thinks of the song. Claude never invents an opinion for him; leave a marked gap.
+- **Dan's part stays very close to his own words.** Keep his profanity.
 - **Bandcamp link on every song** where possible (artists earn more there).
 - **"Under the radar" badge** for artists under 50K Spotify monthly listeners (`UNDER_RADAR_LIMIT` in `build.py`). The number itself is never shown.
 - **Don't call the site a "zine".**
@@ -67,7 +68,8 @@ Last updated: 2026-12-15
 
 1. **Fact card.** Look the song up in `data/master.csv` (keyed by `spotify_track_id`) and `data/research.csv`. Check the song's Bandcamp page with WebFetch for location, credits and the numeric `bandcamp_track_id` or `bandcamp_album_id`.
 2. **Dan checks the facts** and corrects anything wrong.
-3. **Dan gives rough thoughts.** Claude drafts a 2–4 paragraph essay plus a pull quote. Dan approves or edits.
+3. **Claude drafts the background**: who the artist is, recent history, how the song came about. Show it with the fact card and flag anything sources disagree on.
+   **Dan adds his thoughts on the song.** Claude works them in, then offers three pull quotes (A/B/C, one recommended) from Dan's own words. Dan approves or edits.
 4. **Dan uploads a photo** and gives the credit. Save it as `static/img/photos/<artist-slug>.jpg`. Add `photo`, `photo_alt`, `photo_credit` (and `photo_focus_x` if the subject is off-center; `ig_photo_y: 0` if the Instagram image cuts off a face near the top; `cover_photo_y: 0` if the song page cover cuts off a head on desktop). `photos.py` applies the faded look automatically.
 5. **Release it.** Lower `countdown_at` by one in `songs.yaml`. Run `python3 build.py` to check for errors.
 6. **Instagram image.** `python3 tools/make_instagram.py <rank>` writes `static/instagram/<rank>.png`. Look at it (check the face isn't cropped out), send it to Dan in chat, and upload it to the Drive folder.
