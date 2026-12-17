@@ -58,7 +58,7 @@ Last updated: 2026-12-17
 - **Always add where they moved from** ("via …") when an artist lives in a city people move to, like Brooklyn or Philadelphia. Dan: where they came from matters (`home_via` in `songs.yaml`).
 - **Claude drafts first, Dan adds his thoughts** (since 2026-12-17). Claude writes the facts and the artist's recent history (2–3 short paragraphs, every fact sourced). Dan then adds what he thinks of the song. Claude never invents an opinion for him; leave a marked gap.
 - **Write the background for someone who has never heard of the artist.** Say who each person is, what each number counts ("her 44th release of any kind since 2017", not "her 44th"), and what each band, studio or magazine is. One idea per sentence.
-- **Dan's part stays very close to his own words.** Keep his profanity.
+- **Dan's part: keep his voice and opinions, but jazz up the prose** (since 2026-12-17). Don't just fix typos; add vivid verbs, imagery and rhythm so it sparkles. Never add an opinion he didn't give. Show him the new phrasing before it goes live. Keep his profanity.
 - **Bandcamp link on every song** where possible (artists earn more there).
 - **"Under the radar" badge** for artists under 50K Spotify monthly listeners (`UNDER_RADAR_LIMIT` in `build.py`). The number itself is never shown.
 - **Don't call the site a "zine".**
