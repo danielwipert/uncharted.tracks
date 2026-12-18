@@ -1,0 +1,21 @@
+# Checks every published song's Spotify, Apple Music, YouTube and Bandcamp links.
+# Run it from GitHub: Actions tab -> "Check song links" -> Run workflow. Changes nothing.
+name: Check song links
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pyyaml
+      - name: Check links
+        env:
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+        run: python tools/check_links.py
