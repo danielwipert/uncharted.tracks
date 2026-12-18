@@ -41,7 +41,7 @@ def check_spotify(song, tok):
         verdict = f"{'OK' if playable else 'NOT PLAYABLE'}: \"{name}\" by {who} (album: {t['album']['name']}, {t['album']['release_date']})"
         if linked:
             verdict += f" [Spotify redirects to new ID {t['id']}]"
-        if playable and not linked:
+        if playable and not linked and not os.environ.get("ALWAYS_SEARCH"):
             return verdict
     # Look for the current version.
     q = f'track:"{song["title"]}" artist:"{song["artist"].split(" feat.")[0]}"'
@@ -56,15 +56,19 @@ def check_apple(song):
     url = song.get("apple_music_url")
     if not url:
         return "none"
-    m = re.search(r"[?&]i=(\d+)", url) or re.search(r"/song/(?:[^/]+/)?(\d+)", url)
+    m = re.search(r"[?&]i=(\d+)", url) or re.search(r"/song/(?:[^/]+/)?(\d+)", url) or re.search(r"/album/(?:[^/]+/)?(\d+)", url)
     if not m:
         return f"CAN'T READ ID in {url}"
     r = requests.get("https://itunes.apple.com/lookup", params={"id": m.group(1), "country": "US"}, headers=UA, timeout=30)
     res = r.json().get("results", []) if r.ok else []
-    if not res:
-        return f"BROKEN (Apple has no song {m.group(1)})"
-    x = res[0]
-    return f"OK: \"{x.get('trackName')}\" by {x.get('artistName')}"
+    if res:
+        x = res[0]
+        return f"OK: \"{x.get('trackName') or x.get('collectionName')}\" by {x.get('artistName')}"
+    v = f"BROKEN (Apple has no item {m.group(1)})"
+    q = requests.get("https://itunes.apple.com/search", params={"term": f"{song['artist']} {song['title']}", "entity": "song", "country": "US", "limit": 5}, headers=UA, timeout=30)
+    for x in (q.json().get("results", []) if q.ok else []):
+        v += f"\n      candidate: {x.get('trackViewUrl','').split('&uo')[0]}  \"{x.get('trackName')}\" by {x.get('artistName')} ({x.get('collectionName')})"
+    return v
 
 def check_youtube(song):
     url = song.get("youtube_url")

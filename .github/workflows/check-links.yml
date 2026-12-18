@@ -3,6 +3,10 @@
 name: Check song links
 on:
   workflow_dispatch:
+    inputs:
+      search:
+        description: "Also search for other versions of every song (yes/no)"
+        default: "no"
 permissions:
   contents: read
 jobs:
@@ -18,4 +22,5 @@ jobs:
         env:
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+          ALWAYS_SEARCH: ${{ github.event.inputs.search == 'yes' && '1' || '' }}
         run: python tools/check_links.py
