@@ -209,6 +209,11 @@
       frame.setAttribute('allowfullscreen', '');
       if (row.dataset.height === '0') { frame.className = 'is-video'; } else { frame.height = row.dataset.height; }
       box.appendChild(frame);
+      var backup = document.createElement('a');
+      backup.className = 'player-backup mono';
+      backup.href = row.href; backup.target = '_blank'; backup.rel = 'noopener';
+      backup.textContent = 'Player not loading? Open in ' + row.dataset.service + ' \u2197';
+      box.appendChild(backup);
       box.hidden = false;
       document.querySelectorAll('.jcard-row').forEach(function (r) { r.classList.toggle('is-playing', r === row); });
       var strip = document.querySelector('.now-playing');

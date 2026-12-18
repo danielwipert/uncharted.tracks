@@ -361,3 +361,6 @@ html { overflow-x: clip; }
 .polaroid-title { padding-right: 40px; }
 .polaroid.big .polaroid-title { padding-right: 70px; }
 @media (min-width: 1024px) { .polaroid-title { padding-right: 48px; } .polaroid.big .polaroid-title { padding-right: 92px; } }
+
+.player-backup { display: inline-block; margin-top: 8px; font-size: 12px; color: var(--ink-soft, #4A453F); text-decoration: underline; text-underline-offset: 3px; }
+.player-backup:hover { color: var(--ink); }

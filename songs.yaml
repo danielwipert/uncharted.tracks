@@ -524,7 +524,6 @@ songs:
     bandcamp_url: "https://capecrush.bandcamp.com/track/place-memory"
     bandcamp_track_id: "1969472222"
     spotify_url: "https://open.spotify.com/track/5f34SwpHsucJRF4Lueqjzl"   # album version, May 2026
-    spotify_embed: false   # Spotify blocks its mini player for this band; the row opens Spotify
     under_the_radar: true   # 2.3K listeners
     apple_music_url: "https://music.apple.com/us/album/place-memory/1869389274?i=1869389275"
     youtube_url: "https://www.youtube.com/watch?v=kI2J4oNpNHQ"
