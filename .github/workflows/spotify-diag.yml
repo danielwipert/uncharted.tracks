@@ -1,0 +1,24 @@
+# Debug tool: prints what Spotify says about some track IDs. Changes nothing.
+name: Spotify diagnostics
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Spotify track IDs, separated by commas"
+        required: true
+permissions:
+  contents: read
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - env:
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+          IDS: ${{ github.event.inputs.ids }}
+        run: python tools/spotify_diag.py "$IDS"
