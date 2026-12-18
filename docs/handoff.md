@@ -78,6 +78,7 @@ Last updated: 2026-12-17
 4. **Dan uploads a photo** and gives the credit. Save it as `static/img/photos/<artist-slug>.jpg`. Add `photo`, `photo_alt`, `photo_credit` (and `photo_focus_x` if the subject is off-center; `ig_photo_y: 0` if the Instagram image cuts off a face near the top; `cover_photo_y: 0` if the song page cover cuts off a head on desktop). `photos.py` applies the faded look automatically.
 5. **Release it.** Lower `countdown_at` by one in `songs.yaml`. Run `python3 build.py` to check for errors.
 6. **Instagram image.** `python3 tools/make_instagram.py <rank>` writes `static/instagram/<rank>.png`. Look at it (check the face isn't cropped out), send it to Dan in chat, and upload it to the Drive folder.
+7. **Link-preview card.** `python3 tools/make_share_cards.py <rank>` writes `static/share/<rank>.jpg` (1200x630), which Slack, iMessage and LinkedIn show when the song's link is shared. Look at it before pushing.
 7. **Log it.** Add a row to `docs/decisions.md`, then update section 1 of this file.
 8. **Push.** `git -c push.negotiate=true push origin HEAD:main`, wait about a minute, then `gh run list --repo danielwipert/uncharted.tracks --limit 1` to confirm the build passed. Open the live page to check it.
 

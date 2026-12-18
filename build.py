@@ -218,6 +218,8 @@ def add_extras(songs):
             song.setdefault("home_line", f"Based in {song['home_base']}")
             song.setdefault("home_sticker", f"BASED IN {song['home_base_short'].upper()}")
         song["listen"] = listen_rows(song)
+        # Wide link-preview card made by tools/make_share_cards.py, if there is one.
+        song["share_img"] = f"static/share/{song['rank']}.jpg" if (Path(__file__).parent / "static" / "share" / f"{song['rank']}.jpg").exists() else None
         # Each polaroid on the wall leans a little, in a repeating pattern.
         song["tilt"] = TILTS[i % len(TILTS)]
         # Each song gets one print-shop ink, rotating by rank (No. 50 = red, 49 = mustard, ...).
