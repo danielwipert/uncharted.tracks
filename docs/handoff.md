@@ -11,7 +11,7 @@ Last updated: 2026-12-17
 | Item | Status |
 | --- | --- |
 | Live on the site | No. 50 down to No. 33 (`countdown_at: 33` in `songs.yaml`) |
-| Next song | **No. 32**: Dan names the song. Then Claude makes the fact card and drafts the background (section 4). Later: second songs from Bay Faction (Year of the Dog EP) and Yuni (likely "Stress me out"). Recheck listener counts near 50K before giving the badge. If a song came out before 2026, set `release_year`. When home base is a region, not a town, set `home_line` and `home_sticker` (see No. 33). Fact-check any bio text Dan pastes before using it |
+| Next song | **No. 32**: Dan names the song. Then Claude makes the fact card and drafts the background (section 4). Later: second songs from Bay Faction (Year of the Dog EP) and Yuni (likely "Stress me out"). Recheck listener counts near 50K before giving the badge. If a song came out before 2026, set `release_year`. When home base is a region, Dan wants it written like a town: "North Shore, MA" (set `home_sticker` so the state shows, see No. 33). Fact-check any bio text Dan pastes before using it |
 | Open loose ends | None. (No. 44 Anna Graves photo checked and approved by Dan on 2026-12-09.) |
 
 ### Released so far
