@@ -195,6 +195,61 @@
 </div>
 
 <script>
+  function plainFrame(row) {
+    var frame = document.createElement('iframe');
+    frame.src = row.dataset.embed;
+    frame.title = row.dataset.service + ' player';
+    frame.allow = 'autoplay *; encrypted-media *; clipboard-write; fullscreen; picture-in-picture';
+    frame.setAttribute('allowfullscreen', '');
+    if (row.dataset.height === '0') { frame.className = 'is-video'; } else { frame.height = row.dataset.height; }
+    return frame;
+  }
+
+  // Spotify's player sometimes fails to load ("Page not available") and works
+  // on the next try. Spotify's official iFrame API tells us when the player is
+  // ready, so if it hasn't loaded after a few seconds we quietly reload it,
+  // up to 3 times. If the API itself can't load, we fall back to a plain player.
+  var spotifyApi = null, spotifyWaiting = [], spotifyFailed = false;
+  window.spotifyLog = [];
+  function withSpotifyApi(ok, fail) {
+    if (spotifyApi) { ok(spotifyApi); return; }
+    if (spotifyFailed) { fail(); return; }
+    spotifyWaiting.push([ok, fail]);
+    if (spotifyWaiting.length > 1) return;
+    window.onSpotifyIframeApiReady = function (api) {
+      spotifyApi = api;
+      spotifyWaiting.splice(0).forEach(function (w) { w[0](api); });
+    };
+    function giveUp() {
+      if (spotifyApi || spotifyFailed) return;
+      spotifyFailed = true;
+      spotifyWaiting.splice(0).forEach(function (w) { w[1](); });
+    }
+    var script = document.createElement('script');
+    script.src = 'https://open.spotify.com/embed/iframe-api/v1';
+    script.async = true;
+    script.onerror = giveUp;
+    document.head.appendChild(script);
+    setTimeout(giveUp, 6000);
+  }
+  function spotifyPlayer(holder, uri, height, fallback) {
+    withSpotifyApi(function (api) {
+      api.createController(holder, { uri: uri, width: '100%', height: height }, function (ctrl) {
+        var ready = false, tries = 0;
+        ctrl.addListener('ready', function () { ready = true; window.spotifyLog.push('ready after ' + tries + ' retries'); });
+        (function check() {
+          setTimeout(function () {
+            if (ready || tries >= 3) return;
+            tries += 1;
+            window.spotifyLog.push('retry ' + tries);
+            ctrl.loadUri(uri);
+            check();
+          }, 4000);
+        })();
+      });
+    }, fallback);
+  }
+
   // Tapping a row that has a player opens it right here on the page.
   // Rows without a player (like YouTube Music) just open the service.
   document.querySelectorAll('.jcard-row[data-embed]').forEach(function (row) {
@@ -202,13 +257,14 @@
       event.preventDefault();
       var box = document.querySelector('.player');
       box.innerHTML = '';
-      var frame = document.createElement('iframe');
-      frame.src = row.dataset.embed;
-      frame.title = row.dataset.service + ' player';
-      frame.allow = 'autoplay *; encrypted-media *; clipboard-write; fullscreen; picture-in-picture';
-      frame.setAttribute('allowfullscreen', '');
-      if (row.dataset.height === '0') { frame.className = 'is-video'; } else { frame.height = row.dataset.height; }
-      box.appendChild(frame);
+      var spotifyId = row.dataset.service === 'Spotify' && (row.dataset.embed.match(/embed\/track\/([A-Za-z0-9]+)/) || [])[1];
+      if (spotifyId) {
+        var holder = document.createElement('div');
+        box.appendChild(holder);
+        spotifyPlayer(holder, 'spotify:track:' + spotifyId, Number(row.dataset.height), function () { box.replaceChild(plainFrame(row), holder); });
+      } else {
+        box.appendChild(plainFrame(row));
+      }
       var backup = document.createElement('a');
       backup.className = 'player-backup mono';
       backup.href = row.href; backup.target = '_blank'; backup.rel = 'noopener';
