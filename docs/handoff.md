@@ -10,8 +10,8 @@ Last updated: 2026-12-17
 
 | Item | Status |
 | --- | --- |
-| Live on the site | No. 50 down to No. 34 (`countdown_at: 34` in `songs.yaml`) |
-| Next song | **No. 33, "Place Memory" by Cape Crush** (hidden draft): North Shore, MA · Wanna Hear It Records · May 2026 (album; single was Feb) · 3:39 · written by Ali Lipman, James Christopher, Jake Letizia and Cody Rico · gets the Under the radar badge (2.3K). Background and Dan's thoughts drafted 2026-12-17. YouTube views (308K) look like paid ads; Dan kept the badge. Pull quote picked. Open: photo plus credit (lead: band photos by Cat Meade). Later: second songs from Bay Faction (Year of the Dog EP) and Yuni (likely "Stress me out"). Recheck listener counts near 50K before giving the badge. If a song came out before 2026, set `release_year`. Fact-check any bio text Dan pastes before using it |
+| Live on the site | No. 50 down to No. 33 (`countdown_at: 33` in `songs.yaml`) |
+| Next song | **No. 32**: Dan names the song. Then Claude makes the fact card and drafts the background (section 4). Later: second songs from Bay Faction (Year of the Dog EP) and Yuni (likely "Stress me out"). Recheck listener counts near 50K before giving the badge. If a song came out before 2026, set `release_year`. When home base is a region, not a town, set `home_line` and `home_sticker` (see No. 33). Fact-check any bio text Dan pastes before using it |
 | Open loose ends | None. (No. 44 Anna Graves photo checked and approved by Dan on 2026-12-09.) |
 
 ### Released so far
@@ -35,6 +35,7 @@ Last updated: 2026-12-17
 | 36 | Something Real | The Guest List |
 | 35 | Born Again | Star Moles |
 | 34 | Open Dreaming | Brotherkenzie |
+| 33 | Place Memory | Cape Crush |
 
 ---
 

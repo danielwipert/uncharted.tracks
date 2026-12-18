@@ -213,7 +213,7 @@ def add_extras(songs):
             song["home_line"] = f"Based in {song['home_base_short']}, via {song['home_via']}"
             song.setdefault("home_sticker", f"{song['home_base_short'].upper()} VIA {song['home_via'].upper()}")
         else:
-            song["home_line"] = f"Based in {song['home_base']}"
+            song.setdefault("home_line", f"Based in {song['home_base']}")
             song.setdefault("home_sticker", f"BASED IN {song['home_base_short'].upper()}")
         song["listen"] = listen_rows(song)
         # Each polaroid on the wall leans a little, in a repeating pattern.

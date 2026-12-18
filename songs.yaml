@@ -20,7 +20,7 @@ site:
   # true = a hidden preview: search engines are asked not to list the site.
   # Change to false on launch day.
   hidden_preview: false
-  countdown_at: 34
+  countdown_at: 33
   url: "https://unchartedtracks.danielwipert.com"   # used for link previews (Facebook, iMessage, etc.)
   year: 2026
   list_size: 50
@@ -500,10 +500,17 @@ songs:
     title: "Place Memory"
     artist: "Cape Crush"
     home_base: "North Shore, MA"
+    home_line: "Based on the North Shore of Massachusetts"   # region, not a town
+    home_sticker: "BASED ON THE NORTH SHORE"
     record_label: "Wanna Hear It Records"
     release_month: "May"
     duration: "3:39"
     songwriters: "Ali Lipman, James Christopher, Jake Letizia and Cody Rico"
+    photo: "img/photos/cape-crush.jpg"
+    photo_alt: "The four members of Cape Crush crowded together in a dark arcade bar, Ali Lipman leaning her head on a bandmate's shoulder"
+    photo_credit: "Photo: Cat Meade"
+    photo_focus_x: 0.48
+    ig_photo_y: 45
     pull_quote: "Pop punk started oozing up through the cracks in the parking lot of a dead mall in some American exurb."
     essay: |
       Cape Crush is a four-piece band from the North Shore of Massachusetts, the stretch of coast just north of Boston. They call their sound "power-emo." Singer and guitarist Ali Lipman grew up on Cape Ann, the rocky peninsula that gave the band half its name. She was playing her songs solo, mostly as quiet folk songs, when guitarist James Christopher offered to turn them into full-band anthems. They started practicing in early 2022, added Jake Letizia on bass and Cody Rico on drums, and released their first EP, San Souci, in 2023.
