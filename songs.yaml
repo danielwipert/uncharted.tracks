@@ -493,3 +493,30 @@ songs:
     spotify_url: "https://open.spotify.com/track/4beoQDAMGm8ZKuE7BB5Mt3"
     apple_music_url: "https://music.apple.com/us/song/1857559590"
     youtube_url: "https://www.youtube.com/watch?v=Tn6k4IBNQM4"
+
+  - rank: 33
+    # Single came out Feb 25, 2026; album Place Memory came out May 1, 2026 (album month used, per the standing rule).
+    slug: place-memory
+    title: "Place Memory"
+    artist: "Cape Crush"
+    home_base: "North Shore, MA"
+    record_label: "Wanna Hear It Records"
+    release_month: "May"
+    duration: "3:39"
+    songwriters: "Ali Lipman, James Christopher, Jake Letizia and Cody Rico"
+    pull_quote: "[pull quote to come]"
+    essay: |
+      Cape Crush is a four-piece band from the North Shore of Massachusetts, the stretch of coast just north of Boston. They call their sound "power-emo." Singer and guitarist Ali Lipman grew up on Cape Ann, the rocky peninsula that gave the band half its name. She was playing her songs solo, mostly as quiet folk songs, when guitarist James Christopher offered to turn them into full-band anthems. They started practicing in early 2022, added Jake Letizia on bass and Cody Rico on drums, and released their first EP, San Souci, in 2023.
+
+      Place Memory, their first full album, came out in May on Wanna Hear It Records, a small Massachusetts label. They recorded it with producer Zach Weeks at God City Studio in Salem. Much of the album deals with grief. Lipman lost her mother to a drunk driver when she was 22, just five months after becoming a mother herself.
+
+      The title song started with an advice column. In 2011, a reader wrote to "Dear Sugar," a column on the literary website The Rumpus, unsure whether to have children. Sugar answered with a poem by the Swedish poet Tomas Tranströmer, "The Blue House," which pictures the life we didn't choose as a sister ship sailing a different route. Lipman turned that idea into a song about spending a day with a sister from a life she never lived. The title comes from the idea that a place can soak up what happened there and play it back, like a vinyl record.
+
+      The ending is a tribute. Cody Rico stepped away from drumming for health reasons after a late-2024 show at the Bit Bar in Salem, and this album holds his last recorded drum parts. The crowd chanting his name at the very end of the song was recorded at that show, more than 300 people strong. Mike O'Toole now plays drums in the band.
+
+      [Dan's thoughts on the song to come]
+    bandcamp_url: "https://capecrush.bandcamp.com/track/place-memory"
+    bandcamp_track_id: "1969472222"
+    spotify_url: "https://open.spotify.com/track/4Pj3pz8YHHWjsX7cPVOxjS"
+    apple_music_url: "https://music.apple.com/us/album/place-memory/1869389274?i=1869389275"
+    youtube_url: "https://www.youtube.com/watch?v=kI2J4oNpNHQ"
