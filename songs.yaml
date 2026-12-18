@@ -347,7 +347,8 @@ songs:
 
       As for the music itself, it sounds and feels raw, less in the production than in the energy. It has the intensity of punk with the production aesthetic of Steve Albini, the late engineer behind records like Nirvana's In Utero and the Pixies' Surfer Rosa. That, of course, is an iconic pairing.
     bandcamp_url: "https://thewisconaut.bandcamp.com/"
-    spotify_url: "https://open.spotify.com/track/42SVws49jAtVUeKywQUbOC"
+    spotify_url: "https://open.spotify.com/track/0uvbxIlIg0Fbi6kI33Ridf"   # album version (County XX); old single link now redirects
+    under_the_radar: false   # 59K listeners
     apple_music_url: "https://music.apple.com/us/album/8-ball-losers-gonna-win/1888111310?i=1888111311"
     youtube_url: "https://www.youtube.com/watch?v=d2xLL30muLo"
 
@@ -455,8 +456,9 @@ songs:
 
       There's a bluesy swagger to it that I really enjoy, and the whole thing swings like a pendulum. The verse tips into the chorus, the chorus tips back into the verse, and you're never quite sure where one ends and the other begins. There's grit and looseness at the same time, an intoxicating combo.
     bandcamp_url: "https://starmoles.bandcamp.com/track/born-again-bonus-track"
-    spotify_url: "https://open.spotify.com/track/4l1qY5SuMnNExzQCVtS6OS"
-    apple_music_url: "https://music.apple.com/us/song/6812869036"
+    spotify_url: "https://open.spotify.com/track/1WwPlmneXG71vStRDHf6m5"   # Highway to Hell bonus track; old single link now redirects
+    under_the_radar: false   # 383K listeners
+    apple_music_url: "https://music.apple.com/us/album/born-again-bonus-track/6828041299?i=6828041905"
     youtube_url: "https://www.youtube.com/watch?v=0E8_CvN1BgE"
 
   - rank: 34
@@ -521,6 +523,8 @@ songs:
       The band calls it power-emo. I call it pop punk. Same coin, two sides. And I guess pop punk is coming back around. It never really went away, but it lay dormant for a good 15 years. Then Covid scrambled time and space so badly that somewhere around 2023, pop punk started oozing up through the cracks in the parking lot of a dead mall in some American exurb.
     bandcamp_url: "https://capecrush.bandcamp.com/track/place-memory"
     bandcamp_track_id: "1969472222"
-    spotify_url: "https://open.spotify.com/track/4Pj3pz8YHHWjsX7cPVOxjS"
+    spotify_url: "https://open.spotify.com/track/5f34SwpHsucJRF4Lueqjzl"   # album version, May 2026
+    spotify_embed: false   # Spotify blocks its mini player for this band; the row opens Spotify
+    under_the_radar: true   # 2.3K listeners
     apple_music_url: "https://music.apple.com/us/album/place-memory/1869389274?i=1869389275"
     youtube_url: "https://www.youtube.com/watch?v=kI2J4oNpNHQ"

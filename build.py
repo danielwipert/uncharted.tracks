@@ -126,7 +126,9 @@ def listen_rows(song):
     'embed' = plays on the page when tapped; no embed = opens the service instead."""
     services = [
         ("Bandcamp", song.get("bandcamp_url"), bandcamp_embed(song.get("bandcamp_track_id"), song.get("bandcamp_album_id")), 120, "buy it", True),
-        ("Spotify", song.get("spotify_url"), spotify_embed(song.get("spotify_url")), 152, "", False),
+        # spotify_embed: false = Spotify won't show its mini player for this song, so the row opens Spotify instead.
+        ("Spotify", song.get("spotify_url"), spotify_embed(song.get("spotify_url")) if song.get("spotify_embed", True) else "", 152,
+         "" if song.get("spotify_embed", True) else "opens app", False),
         ("Apple Music", song.get("apple_music_url"), apple_embed(song.get("apple_music_url")), 175, "", False),
         ("YouTube", song.get("youtube_url"), youtube_embed(song.get("youtube_url")), 0, "video", False),
         ("YouTube Music", song.get("youtube_music_url"), "", 0, "opens app", False),

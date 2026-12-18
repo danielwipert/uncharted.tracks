@@ -106,7 +106,11 @@ img { display: block; max-width: 100%; }
 .jcard-rows { list-style: none; margin: 0; padding: 0; }
 .jcard-row { display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 12px; border-top: 1px dashed #8F877A; text-decoration: none; color: var(--ink); transition: background 0.15s ease; }
 .jcard-rows li:first-child .jcard-row { border-top: none; }
-.jcard-row:hover, .jcard-row:focus-visible { background: rgba(244, 111, 82, 0.12); }
+.jcard-row { cursor: pointer; }
+.jcard-row svg { transition: transform 0.15s ease; }
+.jcard-row:hover, .jcard-row:focus-visible, .jcard-row.is-highlight:hover, .jcard-row.is-highlight:focus-visible { background: var(--ink); color: var(--paper); }
+.jcard-row:hover .jcard-note, .jcard-row:focus-visible .jcard-note { color: var(--paper); }
+.jcard-row:hover svg, .jcard-row:focus-visible svg { transform: translateX(3px); }
 .jcard-row.is-highlight { background: var(--spot); }
 .jcard-row.is-playing { box-shadow: inset 6px 0 0 var(--ink); }
 .jcard-code { width: 24px; flex-shrink: 0; }
